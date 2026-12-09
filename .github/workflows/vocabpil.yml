@@ -1,0 +1,55 @@
+name: Vocabpil
+
+on:
+  schedule:
+    # GitHub uses UTC. India time (IST) = UTC + 5:30
+    - cron: '30 2 * * 1-6'   # 08:00 IST  Mon-Sat  -> morning
+    - cron: '30 8 * * 1-6'   # 14:00 IST  Mon-Sat  -> afternoon
+    - cron: '30 14 * * 1-6'  # 20:00 IST  Mon-Sat  -> night
+    - cron: '30 3 * * 0'     # 09:00 IST  Sunday   -> revision
+    - cron: '0 4 * * 0'      # 09:30 IST  Sunday   -> story + quiz
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Which message to send now (test)'
+        required: true
+        default: 'morning'
+        type: choice
+        options: [morning, afternoon, night, sunday_revision, sunday_story]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vocabpil
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install -r requirements.txt
+
+      - name: Send Vocabpil message
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LEVEL: ${{ vars.LEVEL }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          SLOT: ${{ github.event.inputs.slot || (github.event.schedule == '30 2 * * 1-6' && 'morning') || (github.event.schedule == '30 8 * * 1-6' && 'afternoon') || (github.event.schedule == '30 14 * * 1-6' && 'night') || (github.event.schedule == '30 3 * * 0' && 'sunday_revision') || 'sunday_story' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python vocabpil.py "$SLOT" $FORCE
+
+      - name: Save the words that were sent
+        run: |
+          git config user.name "vocabpil-bot"
+          git config user.email "vocabpil-bot@users.noreply.github.com"
+          git add data || true
+          git diff --staged --quiet || (git commit -m "Save words" && git push)

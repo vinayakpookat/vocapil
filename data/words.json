@@ -1,0 +1,114 @@
+{
+ "days": {
+  "2026-12-08": [
+   {
+    "de": "der Kopf",
+    "en": "head",
+    "example": "Mein Kopf tut weh.",
+    "example_en": "My head hurts.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "essen",
+    "en": "to eat",
+    "example": "Ich esse jeden Tag einen Apfel.",
+    "example_en": "I eat an apple every day.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "müde",
+    "en": "tired",
+    "example": "Am Abend bin ich oft müde.",
+    "example_en": "In the evening I am often tired.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "der Schnupfen",
+    "en": "sniffles / cold",
+    "example": "Ich habe Husten und Schnupfen.",
+    "example_en": "I have a cough and a cold.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Apotheke",
+    "en": "pharmacy",
+    "example": "Ich muss in der Apotheke Medikamente holen.",
+    "example_en": "I need to get medicine at the pharmacy.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "untersuchen",
+    "en": "to examine",
+    "example": "Der Arzt untersucht den Patienten.",
+    "example_en": "The doctor examines the patient.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Gesundheit",
+    "en": "health",
+    "example": "Gesunde Ernährung ist wichtig für die Gesundheit.",
+    "example_en": "Healthy diet is important for health.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "überweisen",
+    "en": "to refer (medical) / to transfer money",
+    "example": "Der Hausarzt hat mich zum Spezialisten überwiesen.",
+    "example_en": "The primary care physician referred me to the specialist.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "schmerzhaft",
+    "en": "painful",
+    "example": "Die Verletzung am Knie war sehr schmerzhaft.",
+    "example_en": "The knee injury was very painful.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Vorsorgeuntersuchung",
+    "en": "preventive medical check-up",
+    "example": "Regelmäßige Vorsorgeuntersuchungen sind entscheidend für die Früherkennung.",
+    "example_en": "Regular preventive check-ups are crucial for early detection.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "beeinträchtigen",
+    "en": "to impair / to adversely affect",
+    "example": "Die chronischen Schmerzen beeinträchtigen seine Lebensqualität.",
+    "example_en": "The chronic pain impairs his quality of life.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Verfassung",
+    "en": "condition / state",
+    "example": "Er befindet sich nach dem Unfall in einem stabilen Zustand.",
+    "example_en": "He is in a stable condition after the accident.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   }
+  ]
+ }
+}
