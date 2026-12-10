@@ -109,6 +109,116 @@
     "slot": "morning",
     "topic": "health and body"
    }
+  ],
+  "2026-12-10": [
+   {
+    "de": "die Schule",
+    "en": "school",
+    "example": "Die Schule beginnt um acht Uhr.",
+    "example_en": "School starts at eight o'clock.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "lernen",
+    "en": "to learn",
+    "example": "Die Kinder lernen jeden Tag neue Wörter.",
+    "example_en": "The children learn new words every day.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "das Buch",
+    "en": "book",
+    "example": "Ich lese ein deutsches Buch.",
+    "example_en": "I am reading a German book.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Stundenplan",
+    "en": "schedule / timetable",
+    "example": "Hast du schon deinen neuen Stundenplan gesehen?",
+    "example_en": "Have you already seen your new timetable?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "wiederholen",
+    "en": "to repeat / to review",
+    "example": "Wir müssen die Vokabeln für den Test wiederholen.",
+    "example_en": "We need to review the vocabulary for the test.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Note",
+    "en": "grade / mark",
+    "example": "Sie hat eine gute Note in der Prüfung bekommen.",
+    "example_en": "She got a good grade on the exam.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Ratschlag",
+    "en": "advice",
+    "example": "Der Lehrer hat mir einen guten Ratschlag fürs Lernen gegeben.",
+    "example_en": "The teacher gave me good advice for studying.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "sich vorbereiten",
+    "en": "to prepare oneself",
+    "example": "Ich bereite mich intensiv auf die Prüfung vor.",
+    "example_en": "I am preparing intensively for the exam.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "erfolgreich",
+    "en": "successful",
+    "example": "Mit regelmässigem Training war er beim Test erfolgreich.",
+    "example_en": "With regular practice, he was successful in the test.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Bildungspolitik",
+    "en": "educational policy",
+    "example": "Die neuen Reformen in der Bildungspolitik werden kontrovers diskutiert.",
+    "example_en": "The new reforms in educational policy are being controversially discussed.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "widerspiegeln",
+    "en": "to reflect",
+    "example": "Die Testergebnisse widerspiegeln den aktuellen Leistungsstand der Schüler.",
+    "example_en": "The test results reflect the current performance level of the students.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "anspruchsvoll",
+    "en": "demanding / challenging",
+    "example": "Das Seminar an der Universität ist sehr anspruchsvoll.",
+    "example_en": "The seminar at the university is very demanding.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   }
   ]
  }
 }
