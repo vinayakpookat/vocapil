@@ -218,6 +218,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "school and learning"
+   },
+   {
+    "de": "der Hunger",
+    "en": "hunger",
+    "example": "Ich habe großen Hunger.",
+    "example_en": "I am very hungry.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "freundlich",
+    "en": "friendly",
+    "example": "Die Kellnerin ist sehr freundlich.",
+    "example_en": "The waitress is very friendly.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "weinen",
+    "en": "to cry",
+    "example": "Das Baby weint laut.",
+    "example_en": "The baby is crying loudly.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "ärgerlich",
+    "en": "annoying / angry",
+    "example": "Das schlechte Wetter ist ärgerlich.",
+    "example_en": "The bad weather is annoying.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "beruhigen",
+    "en": "to calm down",
+    "example": "Du musst dich jetzt beruhigen.",
+    "example_en": "You need to calm down now.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Eigenschaft",
+    "en": "characteristic / trait",
+    "example": "Geduld ist eine wichtige Eigenschaft.",
+    "example_en": "Patience is an important trait.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Enttäuschung",
+    "en": "disappointment",
+    "example": "Die Niederlage war eine große Enttäuschung.",
+    "example_en": "The defeat was a big disappointment.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "einfühlsam",
+    "en": "empathetic",
+    "example": "Sie ist eine sehr einfühlsame Zuhörerin.",
+    "example_en": "She is a very empathetic listener.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "zweifeln",
+    "en": "to doubt",
+    "example": "Er zweifelt an seiner Entscheidung.",
+    "example_en": "He is doubting his decision.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Ambivalenz",
+    "en": "ambivalence",
+    "example": "Er spürt eine gewisse Ambivalenz gegenüber dem Angebot.",
+    "example_en": "He feels a certain ambivalence towards the offer.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "impulsiv",
+    "en": "impulsive",
+    "example": "Ihre impulsive Art führt oft zu Missverständnissen.",
+    "example_en": "Her impulsive nature often leads to misunderstandings.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Resilienz",
+    "en": "resilience",
+    "example": "Mentale Resilienz hilft in Krisenzeiten.",
+    "example_en": "Mental resilience helps in times of crisis.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
    }
   ]
  }
