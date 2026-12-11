@@ -544,6 +544,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "work and jobs"
+   },
+   {
+    "de": "der Bahnhof",
+    "en": "train station",
+    "example": "Der Bahnhof ist sehr groß.",
+    "example_en": "The train station is very big.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "fahren",
+    "en": "to drive / to travel",
+    "example": "Wir fahren nach Berlin.",
+    "example_en": "We are traveling to Berlin.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "der Koffer",
+    "en": "suitcase",
+    "example": "Mein Koffer ist schwer.",
+    "example_en": "My suitcase is heavy.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "verspätet",
+    "en": "delayed",
+    "example": "Der Bus ist heute verspätet.",
+    "example_en": "The bus is delayed today.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "umsteigen",
+    "en": "to transfer / to change (trains/buses)",
+    "example": "Sie müssen in Frankfurt umsteigen.",
+    "example_en": "You have to change trains in Frankfurt.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "das Gepäck",
+    "en": "luggage",
+    "example": "Wo kann ich mein Gepäck lassen?",
+    "example_en": "Where can I leave my luggage?",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Umleitung",
+    "en": "detour / diversion",
+    "example": "Wegen einer Baustelle gibt es eine Umleitung.",
+    "example_en": "Because of construction work, there is a detour.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "verpassen",
+    "en": "to miss (e.g., a train)",
+    "example": "Ich habe meinen Anschlusszug verpasst.",
+    "example_en": "I missed my connecting train.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Ermäßigung",
+    "en": "discount / reduction",
+    "example": "Gibt es für Studenten eine Ermäßigung?",
+    "example_en": "Is there a discount for students?",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Infrastruktur",
+    "en": "infrastructure",
+    "example": "Eine gute Infrastruktur ist für den Tourismus wichtig.",
+    "example_en": "Good infrastructure is important for tourism.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Mobilität",
+    "en": "mobility",
+    "example": "Alternative Verkehrsmittel fördern die urbane Mobilität.",
+    "example_en": "Alternative means of transport promote urban mobility.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "einhalten",
+    "en": "to adhere to / to keep (e.g., a schedule)",
+    "example": "Der Fahrplan konnte wegen des Sturms nicht eingehalten werden.",
+    "example_en": "The timetable could not be maintained due to the storm.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
    }
   ]
  }
