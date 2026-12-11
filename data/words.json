@@ -436,6 +436,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "shopping and money"
+   },
+   {
+    "de": "die Mutter",
+    "en": "mother",
+    "example": "Meine Mutter kocht gern.",
+    "example_en": "My mother likes to cook.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "das Wasser",
+    "en": "water",
+    "example": "Ich trinke kaltes Wasser.",
+    "example_en": "I am drinking cold water.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "arbeiten",
+    "en": "to work",
+    "example": "Wir arbeiten heute lange.",
+    "example_en": "We are working long today.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Kollege",
+    "en": "colleague",
+    "example": "Mein Kollege trinkt Kaffee.",
+    "example_en": "My colleague is drinking coffee.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "das Büro",
+    "en": "office",
+    "example": "Er arbeitet im Büro.",
+    "example_en": "He works in the office.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "anrufen",
+    "en": "to call (on the phone)",
+    "example": "Ich muss den Chef anrufen.",
+    "example_en": "I have to call the boss.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Bewerbung",
+    "en": "job application",
+    "example": "Ich habe meine Bewerbung abgeschickt.",
+    "example_en": "I sent off my job application.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "kündigen",
+    "en": "to resign / to quit",
+    "example": "Er hat gestern gekündigt.",
+    "example_en": "He resigned yesterday.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "außerdem",
+    "en": "furthermore / besides",
+    "example": "Der Job ist gut, außerdem verdient man gut.",
+    "example_en": "The job is good, furthermore you earn well.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Beförderung",
+    "en": "promotion",
+    "example": "Er hofft auf eine baldige Beförderung.",
+    "example_en": "He is hoping for a promotion soon.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Entlassung",
+    "en": "dismissal / lay-off",
+    "example": "Die Firma kündigte drohende Entlassungen an.",
+    "example_en": "The company announced impending lay-offs.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Work-Life-Balance",
+    "en": "work-life balance",
+    "example": "Eine gute Work-Life-Balance ist mir wichtig.",
+    "example_en": "A good work-life balance is important to me.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
    }
   ]
  }
