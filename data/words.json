@@ -327,6 +327,116 @@
     "slot": "night",
     "topic": "feelings and personality"
    }
+  ],
+  "2026-12-11": [
+   {
+    "de": "das Geld",
+    "en": "money",
+    "example": "Ich habe nicht genug Geld.",
+    "example_en": "I do not have enough money.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "kosten",
+    "en": "to cost",
+    "example": "Wie viel kostet dieser Apfel?",
+    "example_en": "How much does this apple cost?",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "teuer",
+    "en": "expensive",
+    "example": "Der Mantel ist zu teuer.",
+    "example_en": "The coat is too expensive.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "das Sonderangebot",
+    "en": "special offer / sale",
+    "example": "Diese Schuhe sind heute im Sonderangebot.",
+    "example_en": "These shoes are on special offer today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "umtauschen",
+    "en": "to exchange / to return",
+    "example": "Kann ich die Hose umtauschen?",
+    "example_en": "Can I exchange these trousers?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Kreditkarte",
+    "en": "credit card",
+    "example": "Kann man hier mit Kreditkarte bezahlen?",
+    "example_en": "Can one pay here with a credit card?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "erschwinglich",
+    "en": "affordable",
+    "example": "Gute Wohnungen müssen für alle Menschen erschwinglich sein.",
+    "example_en": "Good apartments must be affordable for all people.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Rechnung",
+    "en": "bill / invoice",
+    "example": "Könnten wir bitte die Rechnung haben?",
+    "example_en": "Could we please have the bill?",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "verschwenden",
+    "en": "to waste",
+    "example": "Man sollte kein Wasser und keine Lebensmittel verschwenden.",
+    "example_en": "One should not waste water and food.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Inflation",
+    "en": "inflation",
+    "example": "Die hohe Inflation bereitet vielen Verbrauchern große Sorgen.",
+    "example_en": "High inflation is causing great worry for many consumers.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Konsumgesellschaft",
+    "en": "consumer society",
+    "example": "In einer Konsumgesellschaft kaufen die Menschen oft Dinge, die sie nicht brauchen.",
+    "example_en": "In a consumer society, people often buy things they do not need.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "lukrativ",
+    "en": "lucrative / profitable",
+    "example": "Dieses Geschäft erwies sich als äußerst lukrativ.",
+    "example_en": "This business proved to be extremely lucrative.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   }
   ]
  }
 }
