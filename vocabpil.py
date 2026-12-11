@@ -1,41 +1,44 @@
 """
-Vocabpil - a free Telegram bot that sends fresh German-English vocabulary.
+Vocabpil - Automated German-English vocabulary trainer for Mobile App (PWA) & GitHub Actions.
 
-EVERY message (morning, afternoon, night, Mon-Sat) has 4 sections:
-    A1 : 3 new words
-    A2 : 3 new words
-    B1 : 3 new words
-    B2 : 3 new words
-So each message = 12 new words, each day = 36 new words.
+Mon-Sat (morning, afternoon, night):
+    Generates 3 new words per CEFR level (A1, A2, B1, B2) = 12 new words per slot, 36/day.
 
-Each message is sent as 4 short messages (one per level): a word table + numbered examples.
+Sunday:
+    - sunday_revision : Weekly summary of the past 6 days' words grouped by level.
+    - sunday_story    : One short German story + English translation + 3-question quiz per level.
 
-Sunday: revision of the week's words (grouped by level), then one story + quiz per level.
+All vocabulary, stories, and quizzes are saved to data/ (and mirrored to docs/data/ for the PWA),
+so words never repeat. When APP_URL / NTFY_TOPIC / Telegram are configured, mobile notifications
+redirect straight into the Vocabpil mobile app.
 
-New words are created by Google Gemini (free tier) and saved in data/words.json,
-so a word is never sent twice.
-
-Usage:  python vocabpil.py morning | afternoon | night | sunday_revision | sunday_story
-Add --force to run a slot on any day (handy for testing).
+Usage:
+    python vocabpil.py morning | afternoon | night | sunday_revision | sunday_story | sync
+    Add --force to run any slot regardless of the day of week.
 """
+import datetime as dt
 import html
 import json
 import os
 import random
 import sys
 import time
-import datetime as dt
 from pathlib import Path
+from urllib.parse import urlencode
 from zoneinfo import ZoneInfo
 
 import requests
 
 BASE = Path(__file__).parent
-DATA_FILE = BASE / "data" / "words.json"
+DATA_DIR = BASE / "data"
+DATA_FILE = DATA_DIR / "words.json"
+STORIES_FILE = DATA_DIR / "stories.json"
+META_FILE = DATA_DIR / "meta.json"
+DOCS_DATA_DIR = BASE / "docs" / "data"
 
 
 def load_env():
-    """Read the .env file (used when you run on your own PC)."""
+    """Read the .env file (used when running locally or from server.py)."""
     p = BASE / ".env"
     if p.exists():
         for line in p.read_text(encoding="utf-8").splitlines():
@@ -47,10 +50,14 @@ def load_env():
 
 load_env()
 
-TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "")
-CHAT_ID = os.getenv("CHAT_ID", "")
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN", "").strip()
+CHAT_ID = os.getenv("CHAT_ID", "").strip()
+TELEGRAM_MODE = os.getenv("TELEGRAM_MODE", "auto").strip().lower()  # auto | link | full | off
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-2.5-flash-lite"
+NTFY_TOPIC = os.getenv("NTFY_TOPIC", "").strip()
+NTFY_SERVER = (os.getenv("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+APP_URL = os.getenv("APP_URL", "").strip()
 TZ = ZoneInfo(os.getenv("TIMEZONE") or "Asia/Kolkata")
 
 # ===== SETTINGS YOU CAN CHANGE =====
@@ -77,7 +84,14 @@ TOPICS = [
 ]
 
 
-# ---------- saved words ----------
+# ---------- JSON data persistence (synced to data/ and docs/data/) ----------
+def _write_json_both(filename, payload):
+    encoded = json.dumps(payload, ensure_ascii=False, indent=1)
+    for folder in (DATA_DIR, DOCS_DATA_DIR):
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / filename).write_text(encoded, encoding="utf-8")
+
+
 def load_data():
     if DATA_FILE.exists():
         return json.loads(DATA_FILE.read_text(encoding="utf-8"))
@@ -85,15 +99,67 @@ def load_data():
 
 
 def save_data(data):
-    DATA_FILE.parent.mkdir(exist_ok=True)
-    DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    _write_json_both("words.json", data)
+
+
+def load_stories():
+    if STORIES_FILE.exists():
+        loaded = json.loads(STORIES_FILE.read_text(encoding="utf-8"))
+        loaded.setdefault("stories", {})
+        loaded.setdefault("revisions", {})
+        return loaded
+    return {"stories": {}, "revisions": {}}
+
+
+def save_stories(stories):
+    _write_json_both("stories.json", stories)
+
+
+def update_meta(data, stories=None, latest_date=None, latest_slot=None, latest_action=None):
+    stories = stories or load_stories()
+    days = sorted(data.get("days", {}).keys())
+    total_words = sum(len(ws) for ws in data.get("days", {}).values())
+    prev = {}
+    if META_FILE.exists():
+        try:
+            prev = json.loads(META_FILE.read_text(encoding="utf-8"))
+        except Exception:
+            prev = {}
+
+    if not latest_date and days:
+        latest_date = days[-1]
+    if not latest_slot and latest_date and data.get("days", {}).get(latest_date):
+        latest_slot = data["days"][latest_date][-1].get("slot", "morning")
+
+    meta = {
+        "last_updated": dt.datetime.now(TZ).isoformat(timespec="seconds"),
+        "latest_date": latest_date or prev.get("latest_date", ""),
+        "latest_slot": latest_slot or prev.get("latest_slot", "morning"),
+        "latest_action": latest_action or prev.get("latest_action", "sync"),
+        "total_words": total_words,
+        "total_days": len(days),
+        "total_stories": len(stories.get("stories", {})),
+        "app_url": APP_URL,
+        "ntfy_enabled": bool(NTFY_TOPIC),
+    }
+    _write_json_both("meta.json", meta)
+    return meta
+
+
+def sync_docs_data():
+    """Ensure docs/data/ matches data/ even after manual edits."""
+    data = load_data()
+    stories = load_stories()
+    save_data(data)
+    save_stories(stories)
+    return update_meta(data, stories, latest_action="sync")
 
 
 def known_german(data):
     return {w["de"].strip().lower() for ws in data["days"].values() for w in ws}
 
 
-# ---------- Gemini (free AI) ----------
+# ---------- Gemini AI ----------
 def ask_gemini(prompt):
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is missing")
@@ -111,7 +177,7 @@ def ask_gemini(prompt):
             text = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             text = text.strip().replace("```json", "").replace("```", "").strip()
             return json.loads(text)
-        except Exception as e:  # try again after a short wait
+        except Exception as e:
             last_error = e
             print(f"Attempt {attempt + 1} failed: {e}")
             time.sleep(5 * (attempt + 1))
@@ -119,7 +185,7 @@ def ask_gemini(prompt):
 
 
 def generate_slot_words(data, topic):
-    """One AI request that returns new words for ALL levels (A1, A2, B1, B2)."""
+    """One AI request that returns new words for ALL configured CEFR levels."""
     known = known_german(data)
     recent = sorted(known)[-300:]
     taken = set()
@@ -139,7 +205,7 @@ def generate_slot_words(data, topic):
             'Return a JSON object with the level as the key, like: {"A1":[{"de":"der Tisch","en":"table",'
             '"example":"Der Tisch ist groß.","example_en":"The table is big."}],"A2":[ ... ]}'
         )
-        if isinstance(result, list):  # in case the AI sends a flat list with a "level" field
+        if isinstance(result, list):
             grouped = {}
             for w in result:
                 grouped.setdefault(str(w.get("level", "")).upper(), []).append(w)
@@ -162,18 +228,18 @@ def generate_slot_words(data, topic):
 
 
 def slot_words(slot, today, data):
-    """The 12 words of one slot. Created once; if the slot runs again the same words are reused."""
+    """The 12 words of one slot. Created once; if the slot runs again, the same words are reused."""
     day = data["days"].setdefault(today.isoformat(), [])
     existing = [w for w in day if w.get("slot") == slot]
     if len(existing) >= WORDS_PER_SLOT:
-        return existing
+        return existing, False
     topic = random.choice(TOPICS)
     new = generate_slot_words(data, topic)
     for w in new:
         w.update(slot=slot, topic=topic)
     day[:] = [w for w in day if w.get("slot") != slot] + new
     save_data(data)
-    return new
+    return new, True
 
 
 def week_words(today, data):
@@ -185,15 +251,48 @@ def week_words(today, data):
     return out
 
 
-# ---------- Telegram ----------
+# ---------- App deep link & Push Notifications ----------
+def build_app_link(**params):
+    if not APP_URL:
+        return ""
+    clean = {k: v for k, v in params.items() if v}
+    if not clean:
+        return APP_URL
+    sep = "&" if "?" in APP_URL else "?"
+    return f"{APP_URL}{sep}{urlencode(clean)}"
+
+
+def send_ntfy(title, message, click_url="", tags="books,de"):
+    """Send a free mobile push notification via ntfy.sh that opens the Vocabpil app on tap."""
+    if not NTFY_TOPIC:
+        return False
+    url = f"{NTFY_SERVER}/{NTFY_TOPIC}"
+    headers = {
+        "Title": title.encode("utf-8"),
+        "Tags": tags,
+        "Priority": "default",
+    }
+    if click_url:
+        headers["Click"] = click_url
+        headers["Actions"] = f"view, Open Vocabpil App, {click_url}"
+    try:
+        r = requests.post(url, data=message.encode("utf-8"), headers=headers, timeout=30)
+        print("ntfy:", r.status_code)
+        return r.status_code == 200
+    except Exception as e:
+        print("ntfy notification failed:", e)
+        return False
+
+
+# ---------- Optional Telegram redirect / legacy notifications ----------
 def tg_api(method, **payload):
-    """Call Telegram. Tries up to 3 times if the internet is slow or Telegram times out."""
+    """Call Telegram Bot API with retries."""
     url = f"https://api.telegram.org/bot{TELEGRAM_TOKEN}/{method}"
     last_error = None
     for attempt in range(3):
         try:
             r = requests.post(url, data=payload, timeout=60)
-            if r.status_code == 429:  # Telegram says: too many messages, wait
+            if r.status_code == 429:
                 wait = r.json().get("parameters", {}).get("retry_after", 5)
                 print(f"Telegram asks to wait {wait}s")
                 time.sleep(min(int(wait), 30) + 1)
@@ -202,15 +301,32 @@ def tg_api(method, **payload):
             if r.status_code != 200:
                 raise RuntimeError(f"Telegram error: {r.text[:300]}")
             return r.json()
-        except requests.exceptions.RequestException as e:  # network problem: try again
+        except requests.exceptions.RequestException as e:
             last_error = e
             print(f"{method}: network problem (try {attempt + 1}/3): {type(e).__name__}")
             time.sleep(4 * (attempt + 1))
     raise RuntimeError(f"Telegram failed after 3 tries: {last_error}")
 
 
+def send_telegram_redirect(title, summary, click_url):
+    """Send one compact Telegram alert with an Open App button so Telegram redirects to the mobile app."""
+    if not (TELEGRAM_TOKEN and CHAT_ID) or TELEGRAM_MODE == "off":
+        return False
+    text = f"<b>{html.escape(title)}</b>\n{html.escape(summary)}"
+    payload = {"chat_id": CHAT_ID, "text": text, "parse_mode": "HTML"}
+    if click_url:
+        payload["reply_markup"] = json.dumps({
+            "inline_keyboard": [[{"text": "📱 Open Vocabpil App", "url": click_url}]]
+        })
+    try:
+        tg_api("sendMessage", **payload)
+        return True
+    except Exception as e:
+        print("Telegram redirect alert failed:", e)
+        return False
+
+
 def send(text):
-    """Send text; long text is split at line breaks (Telegram limit is 4096 characters)."""
     chunks, cur = [], ""
     for line in text.split("\n"):
         if len(cur) + len(line) + 1 > 3800 and cur:
@@ -224,7 +340,6 @@ def send(text):
 
 
 def short_meaning(en):
-    """Keep the table narrow on a phone: use only the first meaning."""
     en = str(en).strip()
     for sep in (" / ", ";", " ("):
         if sep in en:
@@ -233,8 +348,6 @@ def short_meaning(en):
 
 
 def word_table(words):
-    """Short words: neat two-column table (monospace).
-    Long words (too wide for a phone): normal text, German in bold with the meaning below - no code box."""
     pairs = [(str(w["de"]).strip(), short_meaning(w["en"])) for w in words]
     width = max(len(de) for de, _ in pairs) + 2
     if all(width + len(en) <= 32 for _, en in pairs):
@@ -245,22 +358,14 @@ def word_table(words):
 
 
 def example_list(words):
-    """Numbered examples: German (italic), a blank line, then English. Bigger gap between examples."""
     e = lambda x: html.escape(str(x), quote=False)
     items = []
     for n, w in enumerate(words, 1):
         item = f"<i>{n}. {e(w['example'])}</i>"
         if w.get("example_en"):
-            item += f"\n\n{e(w['example_en'])}"   # blank line between German and English
+            item += f"\n\n{e(w['example_en'])}"
         items.append(item)
-    return "\n\n\n".join(items)                   # two blank lines between examples
-
-
-def format_word(w):
-    line = f"🇩🇪 {w['de']}  →  🇬🇧 {w['en']}\n   {w['example']}"
-    if w.get("example_en"):
-        line += f"\n   ({w['example_en']})"
-    return line
+    return "\n\n\n".join(items)
 
 
 def send_quiz(level, questions):
@@ -273,88 +378,203 @@ def send_quiz(level, questions):
         if len(options) < 2 or not 0 <= correct < len(options):
             continue
         order = list(range(len(options)))
-        random.shuffle(order)  # so the right answer is not always first
-        tg_api("sendPoll", chat_id=CHAT_ID, question=f"[{level}] {q['q']}"[:300],
-               options=json.dumps([options[i] for i in order], ensure_ascii=False), type="quiz",
-               correct_option_id=order.index(correct), is_anonymous="false")
+        random.shuffle(order)
+        tg_api(
+            "sendPoll",
+            chat_id=CHAT_ID,
+            question=f"[{level}] {q['q']}"[:300],
+            options=json.dumps([options[i] for i in order], ensure_ascii=False),
+            type="quiz",
+            correct_option_id=order.index(correct),
+            is_anonymous="false",
+        )
 
 
-# ---------- slots ----------
+def _should_send_full_telegram():
+    if not (TELEGRAM_TOKEN and CHAT_ID) or TELEGRAM_MODE == "off":
+        return False
+    if TELEGRAM_MODE == "full":
+        return True
+    if TELEGRAM_MODE == "link":
+        return False
+    # auto: redirect to app whenever APP_URL is configured; otherwise legacy full Telegram only if no ntfy
+    return not bool(APP_URL) and not bool(NTFY_TOPIC)
+
+
+# ---------- Automation slots ----------
 def run_words(slot, today):
-    """One short message per level (A1, A2, B1, B2): a word table, then numbered example sentences."""
-    words = slot_words(slot, today, load_data())
-    icon = {"morning": "🌅 Good morning", "afternoon": "☀️ Good afternoon", "night": "🌙 Good evening"}[slot]
-    topic = words[0].get("topic", "")
-    head = f"<b>{icon}, Vocabpil</b>"
-    if topic:
-        head += f"\n<i>Topic: {html.escape(topic, quote=False)}</i>"
-    messages = []
-    for lv in LEVELS:
-        lw = [w for w in words if w.get("level") == lv]
-        if lw:
-            messages.append(f"{LEVEL_ICON[lv]} <b>{lv} · {LEVEL_NAME[lv]}</b>\n\n"
-                            f"{word_table(lw)}\n\n{example_list(lw)}")
-    if messages:
-        messages[0] = head + "\n\n════════════════\n\n" + messages[0]
-    for m in messages:
-        tg_api("sendMessage", chat_id=CHAT_ID, text=m, parse_mode="HTML")
-        time.sleep(0.7)  # keeps the messages in the right order
+    """Generate/save daily words for the mobile app and notify/redirect."""
+    data = load_data()
+    words, created = slot_words(slot, today, data)
+    update_meta(data, latest_date=today.isoformat(), latest_slot=slot, latest_action=slot)
+
+    label = {"morning": "Morning", "afternoon": "Afternoon", "night": "Night"}[slot]
+    topic = words[0].get("topic", "mixed") if words else ""
+    preview = ", ".join(w["de"] for w in words[:4])
+    click_url = build_app_link(tab="today", date=today.isoformat(), slot=slot)
+
+    send_ntfy(
+        title=f"Vocabpil · {label} ({len(words)} words)",
+        message=f"Topic: {topic}\n{preview}...",
+        click_url=click_url,
+    )
+
+    if _should_send_full_telegram():
+        icon = {"morning": "🌅 Good morning", "afternoon": "☀️ Good afternoon", "night": "🌙 Good evening"}[slot]
+        head = f"<b>{icon}, Vocabpil</b>"
+        if topic:
+            head += f"\n<i>Topic: {html.escape(topic, quote=False)}</i>"
+        messages = []
+        for lv in LEVELS:
+            lw = [w for w in words if w.get("level") == lv]
+            if lw:
+                messages.append(
+                    f"{LEVEL_ICON[lv]} <b>{lv} · {LEVEL_NAME[lv]}</b>\n\n"
+                    f"{word_table(lw)}\n\n{example_list(lw)}"
+                )
+        if messages:
+            messages[0] = head + "\n\n════════════════\n\n" + messages[0]
+        for m in messages:
+            tg_api("sendMessage", chat_id=CHAT_ID, text=m, parse_mode="HTML")
+            time.sleep(0.7)
+    elif TELEGRAM_TOKEN and CHAT_ID and TELEGRAM_MODE != "off":
+        send_telegram_redirect(
+            f"Vocabpil {label} Ready",
+            f"{len(words)} new German words ({topic}): {preview}...",
+            click_url,
+        )
+
+    return {"date": today.isoformat(), "slot": slot, "topic": topic, "created": created, "words": words}
 
 
 def run_sunday_revision(today):
-    words = week_words(today, load_data())
+    """Prepare weekly revision data for the mobile app and notify/redirect."""
+    data = load_data()
+    words = week_words(today, data)
     if not words:
         print("No words from this week yet.")
-        return
-    send(f"🔁 Weekly revision - {len(words)} words")
-    for lv in LEVELS:
-        lw = [w for w in words if w.get("level") == lv]
-        if lw:
-            send(f"{LEVEL_ICON[lv]} {lv} - {LEVEL_NAME[lv]} ({len(lw)} words)\n\n" +
-                 "\n".join(f"{w['de']} — {w['en']}" for w in lw))
+        update_meta(data, latest_action="sunday_revision")
+        return {"date": today.isoformat(), "count": 0, "words": []}
+
+    stories = load_stories()
+    by_level = {lv: [w for w in words if w.get("level") == lv] for lv in LEVELS}
+    stories["revisions"][today.isoformat()] = {
+        "date": today.isoformat(),
+        "total_words": len(words),
+        "counts": {lv: len(lw) for lv, lw in by_level.items()},
+        "generated_at": dt.datetime.now(TZ).isoformat(timespec="seconds"),
+    }
+    save_stories(stories)
+    update_meta(data, stories, latest_action="sunday_revision")
+
+    click_url = build_app_link(tab="sunday", view="revision", date=today.isoformat())
+    send_ntfy(
+        title=f"Vocabpil · Weekly Revision ({len(words)} words)",
+        message="Review this week's A1–B2 German words inside the app.",
+        click_url=click_url,
+        tags="repeat,de",
+    )
+
+    if _should_send_full_telegram():
+        send(f"🔁 Weekly revision - {len(words)} words")
+        for lv in LEVELS:
+            lw = by_level[lv]
+            if lw:
+                send(
+                    f"{LEVEL_ICON[lv]} {lv} - {LEVEL_NAME[lv]} ({len(lw)} words)\n\n"
+                    + "\n".join(f"{w['de']} — {w['en']}" for w in lw)
+                )
+    elif TELEGRAM_TOKEN and CHAT_ID and TELEGRAM_MODE != "off":
+        send_telegram_redirect(
+            "Vocabpil Weekly Revision Ready",
+            f"Review {len(words)} German words from this week.",
+            click_url,
+        )
+
+    return {"date": today.isoformat(), "count": len(words), "words": words}
 
 
 def run_sunday_story(today):
-    words = week_words(today, load_data())
+    """Generate Sunday stories + interactive quizzes for the mobile app and notify/redirect."""
+    data = load_data()
+    words = week_words(today, data)
     if not words:
         print("No words from this week yet.")
-        return
-    send("📖 Sunday story time! One short story and a small quiz for each level.")
+        update_meta(data, latest_action="sunday_story")
+        return {"date": today.isoformat(), "levels": {}}
+
+    stories = load_stories()
+    day_key = today.isoformat()
+    day_stories = stories["stories"].setdefault(day_key, {})
+
     for lv in LEVELS:
+        if lv in day_stories and day_stories[lv].get("story"):
+            continue
         lw = [w for w in words if w.get("level") == lv]
         if not lw:
             continue
         pick = random.sample(lw, min(15, len(lw)))
         pairs = [f"{w['de']} = {w['en']}" for w in pick]
         try:
-            data = ask_gemini(
+            generated = ask_gemini(
                 f"Write a short German story (about 100 words, CEFR level {lv}) that uses as many of "
                 f"these words as possible: {pairs}. Then write 3 multiple-choice questions (3 options each) "
                 "that test the meaning of some of these words. Return JSON exactly like: "
                 '{"story":"...","english":"English translation of the story",'
                 '"quiz":[{"q":"What does \'der Tisch\' mean?","options":["table","door","book"],"answer":0}]}'
             )
-            send(f"{LEVEL_ICON[lv]} {lv} story\n\n{data['story']}")
-            send(f"🇬🇧 {lv} translation:\n\n{data['english']}")
-            send_quiz(lv, data["quiz"])
+            day_stories[lv] = {
+                "level": lv,
+                "story": generated.get("story", ""),
+                "english": generated.get("english", ""),
+                "quiz": generated.get("quiz", []),
+                "used_words": [w["de"] for w in pick],
+            }
         except Exception as e:
             print(f"Story for {lv} failed:", e)
+
+    save_stories(stories)
+    update_meta(data, stories, latest_action="sunday_story")
+
+    click_url = build_app_link(tab="sunday", view="story", date=day_key)
+    send_ntfy(
+        title="Vocabpil · Sunday Story & Quiz Ready!",
+        message=f"Read today's German stories & take the quiz ({len(day_stories)} levels).",
+        click_url=click_url,
+        tags="book,quiz,de",
+    )
+
+    if _should_send_full_telegram():
+        send("📖 Sunday story time! One short story and a small quiz for each level.")
+        for lv in LEVELS:
+            item = day_stories.get(lv)
+            if not item:
+                continue
+            send(f"{LEVEL_ICON[lv]} {lv} story\n\n{item['story']}")
+            send(f"🇬🇧 {lv} translation:\n\n{item['english']}")
+            send_quiz(lv, item.get("quiz", []))
+    elif TELEGRAM_TOKEN and CHAT_ID and TELEGRAM_MODE != "off":
+        send_telegram_redirect(
+            "Vocabpil Sunday Story & Quiz Ready",
+            f"Read stories and test yourself across {len(day_stories)} CEFR levels.",
+            click_url,
+        )
+
+    return {"date": day_key, "levels": day_stories}
 
 
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     force = "--force" in sys.argv
     slot = args[0] if args else ""
-    if not (TELEGRAM_TOKEN and CHAT_ID):
-        sys.exit("TELEGRAM_TOKEN or CHAT_ID is missing. Check your .env file.")
 
     today = dt.datetime.now(TZ).date()
     weekday = today.weekday()  # Monday = 0 ... Sunday = 6
-    print(f"Today (India time): {today}, weekday={weekday}, slot={slot}")
+    print(f"Today (IST): {today}, weekday={weekday}, slot={slot}")
 
     if slot in SLOTS:
         if weekday == 6 and not force:
-            print("Sunday: no new words today.")
+            print("Sunday: no new daily words today.")
             return
         run_words(slot, today)
     elif slot == "sunday_revision":
@@ -367,10 +587,13 @@ def main():
             print("Not Sunday. Use --force to test.")
             return
         run_sunday_story(today)
+    elif slot == "sync":
+        meta = sync_docs_data()
+        print("Synced docs/data:", json.dumps(meta))
     elif slot == "check":
-        print("Nothing to check any more.")
+        print("Vocabpil app automation ready. Existing words:", len(known_german(load_data())))
     else:
-        sys.exit("Use: morning | afternoon | night | sunday_revision | sunday_story")
+        sys.exit("Use: morning | afternoon | night | sunday_revision | sunday_story | sync")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Vocabpil" />
+  <title>Vocabpil · German Mobile App</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">DE</div>
+        <div>
+          <h1>Vocabpil</h1>
+          <p id="headerSubtitle" class="subtitle">Loading vocabulary...</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="installBtn" class="pill-btn accent hidden" type="button">Install</button>
+        <button id="syncBtn" class="icon-btn" type="button" title="Refresh words" aria-label="Refresh words">↻</button>
+      </div>
+    </header>
+
+    <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+    <main class="main-content">
+      <!-- TAB 1: TODAY / DAILY WORDS -->
+      <section id="tab-today" class="tab-panel active">
+        <div class="controls-card">
+          <div class="date-row">
+            <button id="prevDateBtn" class="nav-arrow" type="button" aria-label="Previous day">‹</button>
+            <select id="dateSelect" class="date-select" aria-label="Select date"></select>
+            <button id="nextDateBtn" class="nav-arrow" type="button" aria-label="Next day">›</button>
+          </div>
+
+          <div id="slotPills" class="segmented-row" role="tablist">
+            <button class="seg-btn active" data-slot="morning" type="button">🌅 Morning</button>
+            <button class="seg-btn" data-slot="afternoon" type="button">☀️ Afternoon</button>
+            <button class="seg-btn" data-slot="night" type="button">🌙 Night</button>
+          </div>
+
+          <div class="filter-row">
+            <div id="levelPills" class="level-pills">
+              <button class="lvl-pill active" data-level="ALL" type="button">All</button>
+              <button class="lvl-pill" data-level="A1" type="button">🟢 A1</button>
+              <button class="lvl-pill" data-level="A2" type="button">🔵 A2</button>
+              <button class="lvl-pill" data-level="B1" type="button">🟠 B1</button>
+              <button class="lvl-pill" data-level="B2" type="button">🔴 B2</button>
+            </div>
+            <input id="searchInput" class="search-input" type="search" placeholder="Search German or English..." />
+          </div>
+        </div>
+
+        <div id="slotSummary" class="slot-summary"></div>
+        <div id="wordsList" class="cards-list"></div>
+      </section>
+
+      <!-- TAB 2: FLASHCARDS -->
+      <section id="tab-practice" class="tab-panel">
+        <div class="controls-card">
+          <div class="practice-top">
+            <select id="deckSelect" class="date-select" aria-label="Flashcard deck">
+              <option value="slot">Current Day &amp; Slot</option>
+              <option value="day">All Words on Selected Day</option>
+              <option value="week">Last 7 Days</option>
+              <option value="unlearned">Unlearned Words Only</option>
+              <option value="all">All Saved Words</option>
+            </select>
+            <button id="shuffleDeckBtn" class="pill-btn" type="button">Shuffle</button>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-meta">
+              <span id="deckCounter">0 / 0</span>
+              <span id="deckLearnedInfo">0 learned</span>
+            </div>
+            <div class="progress-bar"><div id="deckProgressFill" class="progress-fill"></div></div>
+          </div>
+        </div>
+
+        <div id="flashcardStage" class="flashcard-stage"></div>
+      </section>
+
+      <!-- TAB 3: SUNDAY REVISION & STORY QUIZ -->
+      <section id="tab-sunday" class="tab-panel">
+        <div class="controls-card">
+          <div id="sundayViewSwitch" class="segmented-row">
+            <button class="seg-btn active" data-view="story" type="button">📖 Story &amp; Quiz</button>
+            <button class="seg-btn" data-view="revision" type="button">🔁 Weekly Revision</button>
+          </div>
+          <div id="sundayLevelPills" class="level-pills" style="margin-top:10px;">
+            <button class="lvl-pill active" data-slevel="A1" type="button">🟢 A1</button>
+            <button class="lvl-pill" data-slevel="A2" type="button">🔵 A2</button>
+            <button class="lvl-pill" data-slevel="B1" type="button">🟠 B1</button>
+            <button class="lvl-pill" data-slevel="B2" type="button">🔴 B2</button>
+          </div>
+        </div>
+
+        <div id="sundayContent"></div>
+      </section>
+
+      <!-- TAB 4: AUTOMATION & STATS -->
+      <section id="tab-automation" class="tab-panel">
+        <div class="stats-grid" id="statsGrid"></div>
+
+        <div class="info-card">
+          <h3>⚡ Automation Status</h3>
+          <p id="automationStatusText" class="muted"></p>
+          <div id="localGeneratorBox" class="generator-box hidden">
+            <p class="small-label">Run a slot immediately (Local Server Mode):</p>
+            <div class="gen-buttons">
+              <button class="pill-btn" data-gen="morning" type="button">🌅 Morning</button>
+              <button class="pill-btn" data-gen="afternoon" type="button">☀️ Afternoon</button>
+              <button class="pill-btn" data-gen="night" type="button">🌙 Night</button>
+              <button class="pill-btn" data-gen="sunday_revision" type="button">🔁 Revision</button>
+              <button class="pill-btn" data-gen="sunday_story" type="button">📖 Story &amp; Quiz</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <h3>📲 Install on Your Mobile</h3>
+          <ul class="clean-list">
+            <li><strong>Android (Chrome):</strong> Tap the <strong>Install</strong> button above, or menu <strong>⋮ → Install app / Add to Home screen</strong>.</li>
+            <li><strong>iPhone (Safari):</strong> Tap the <strong>Share</strong> icon (□↑) → <strong>Add to Home Screen</strong>.</li>
+            <li><strong>Push Alerts that open this App:</strong> Install the free <strong>ntfy</strong> app on your phone, subscribe to your topic, and set <code>NTFY_TOPIC</code> + <code>APP_URL</code> in GitHub Secrets.</li>
+          </ul>
+          <button id="installBtnCard" class="pill-btn accent full-width hidden" type="button">Install Vocabpil App Now</button>
+        </div>
+
+        <div class="info-card">
+          <h3>🕒 Daily Schedule (IST)</h3>
+          <ul class="clean-list">
+            <li><strong>08:00 AM</strong> · Morning (12 new words: A1–B2)</li>
+            <li><strong>06:00 PM</strong> · Afternoon (12 new words: A1–B2)</li>
+            <li><strong>10:00 PM</strong> · Night (12 new words: A1–B2)</li>
+            <li><strong>Sunday 09:00 / 09:30 AM</strong> · Weekly Revision &amp; Story Quiz</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="today" type="button">
+        <span class="nav-icon">📚</span>
+        <span>Today</span>
+      </button>
+      <button class="nav-item" data-tab="practice" type="button">
+        <span class="nav-icon">🗂️</span>
+        <span>Flashcards</span>
+      </button>
+      <button class="nav-item" data-tab="sunday" type="button">
+        <span class="nav-icon">📖</span>
+        <span>Sunday</span>
+      </button>
+      <button class="nav-item" data-tab="automation" type="button">
+        <span class="nav-icon">⚙️</span>
+        <span>Setup</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

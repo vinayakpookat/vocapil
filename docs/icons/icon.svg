@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="92" y="138" width="328" height="236" rx="118" fill="url(#pill)" opacity="0.16" stroke="url(#pill)" stroke-width="14"/>
+  <rect x="148" y="170" width="216" height="24" rx="12" fill="#18181b"/>
+  <rect x="148" y="202" width="216" height="24" rx="12" fill="#ef4444"/>
+  <rect x="148" y="234" width="216" height="24" rx="12" fill="#facc15"/>
+  <text x="256" y="330" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="88" fill="#f8fafc" letter-spacing="-2">DE</text>
+</svg>

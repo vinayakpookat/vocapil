@@ -1,22 +1,25 @@
-
 name: Vocabpil
 
 on:
   schedule:
-    # Every day - India Standard Time (IST)
-    # Morning: 8:00 AM
-    - cron: '30 2 * * *'
+    # Monday to Saturday - India Standard Time (IST = UTC+5:30)
+    # Morning: 8:00 AM IST
+    - cron: '30 2 * * 1-6'
+    # Evening: 6:00 PM IST
+    - cron: '30 12 * * 1-6'
+    # Night: 10:00 PM IST
+    - cron: '30 16 * * 1-6'
 
-    # Evening: 6:00 PM
-    - cron: '30 12 * * *'
-
-    # Night: 10:00 PM
-    - cron: '30 16 * * *'
+    # Sunday
+    # Weekly revision: 9:00 AM IST
+    - cron: '30 3 * * 0'
+    # Story & quiz: 9:30 AM IST
+    - cron: '0 4 * * 0'
 
   workflow_dispatch:
     inputs:
       slot:
-        description: 'Which message to send now'
+        description: 'Which slot to generate now'
         required: true
         default: 'morning'
         type: choice
@@ -26,6 +29,7 @@ on:
           - night
           - sunday_revision
           - sunday_story
+          - sync
 
 permissions:
   contents: write
@@ -35,15 +39,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  send:
+  generate:
     runs-on: ubuntu-latest
 
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      LEVEL: ${{ vars.LEVEL }}
+      APP_URL: ${{ vars.APP_URL || secrets.APP_URL }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC || vars.NTFY_TOPIC }}
+      NTFY_SERVER: ${{ vars.NTFY_SERVER }}
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       CHAT_ID: ${{ secrets.CHAT_ID }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      LEVEL: ${{ vars.LEVEL }}
-      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+      TELEGRAM_MODE: ${{ vars.TELEGRAM_MODE }}
 
     steps:
       - name: Checkout repository
@@ -59,29 +67,31 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Check environment variables
+      - name: Check required API key
         run: |
-          python -c "import os,sys; keys=['TELEGRAM_TOKEN','CHAT_ID','GEMINI_API_KEY']; missing=[k for k in keys if not os.getenv(k)]; print('Missing variables:', ', '.join(missing) if missing else 'None'); sys.exit(1 if missing else 0)"
+          python -c "import os,sys; ok=bool(os.getenv('GEMINI_API_KEY')); print('GEMINI_API_KEY:', 'OK' if ok else 'MISSING'); sys.exit(0 if ok else 1)"
 
-      - name: Determine message slot
+      - name: Determine slot
         env:
-          SLOT: ${{ github.event.inputs.slot || (github.event.schedule == '30 2 * * *' && 'morning') || (github.event.schedule == '30 12 * * *' && 'afternoon') || 'night' }}
+          SLOT: ${{ github.event.inputs.slot || (github.event.schedule == '30 2 * * 1-6' && 'morning') || (github.event.schedule == '30 12 * * 1-6' && 'afternoon') || (github.event.schedule == '30 16 * * 1-6' && 'night') || (github.event.schedule == '30 3 * * 0' && 'sunday_revision') || 'sunday_story' }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         run: |
           echo "SLOT=$SLOT" >> "$GITHUB_ENV"
+          echo "FORCE=$FORCE" >> "$GITHUB_ENV"
 
-      - name: Send Vocabpil message
+      - name: Generate vocabulary & notify mobile app
         run: |
-          python vocabpil.py "$SLOT" --force
+          python vocabpil.py "$SLOT" $FORCE
 
-      - name: Save generated vocabulary data
+      - name: Save generated data for mobile app
         run: |
           git config user.name "vocabpil-bot"
           git config user.email "vocabpil-bot@users.noreply.github.com"
 
-          git add data/
+          git add data/ docs/data/
 
           if ! git diff --staged --quiet; then
-            git commit -m "Save generated vocabulary words"
+            git commit -m "Update mobile app vocabulary ($SLOT)"
             git push origin main
           else
             echo "No new data to save."

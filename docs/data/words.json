@@ -1,0 +1,550 @@
+{
+ "days": {
+  "2026-12-08": [
+   {
+    "de": "der Kopf",
+    "en": "head",
+    "example": "Mein Kopf tut weh.",
+    "example_en": "My head hurts.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "essen",
+    "en": "to eat",
+    "example": "Ich esse jeden Tag einen Apfel.",
+    "example_en": "I eat an apple every day.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "müde",
+    "en": "tired",
+    "example": "Am Abend bin ich oft müde.",
+    "example_en": "In the evening I am often tired.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "der Schnupfen",
+    "en": "sniffles / cold",
+    "example": "Ich habe Husten und Schnupfen.",
+    "example_en": "I have a cough and a cold.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Apotheke",
+    "en": "pharmacy",
+    "example": "Ich muss in der Apotheke Medikamente holen.",
+    "example_en": "I need to get medicine at the pharmacy.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "untersuchen",
+    "en": "to examine",
+    "example": "Der Arzt untersucht den Patienten.",
+    "example_en": "The doctor examines the patient.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Gesundheit",
+    "en": "health",
+    "example": "Gesunde Ernährung ist wichtig für die Gesundheit.",
+    "example_en": "Healthy diet is important for health.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "überweisen",
+    "en": "to refer (medical) / to transfer money",
+    "example": "Der Hausarzt hat mich zum Spezialisten überwiesen.",
+    "example_en": "The primary care physician referred me to the specialist.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "schmerzhaft",
+    "en": "painful",
+    "example": "Die Verletzung am Knie war sehr schmerzhaft.",
+    "example_en": "The knee injury was very painful.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Vorsorgeuntersuchung",
+    "en": "preventive medical check-up",
+    "example": "Regelmäßige Vorsorgeuntersuchungen sind entscheidend für die Früherkennung.",
+    "example_en": "Regular preventive check-ups are crucial for early detection.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "beeinträchtigen",
+    "en": "to impair / to adversely affect",
+    "example": "Die chronischen Schmerzen beeinträchtigen seine Lebensqualität.",
+    "example_en": "The chronic pain impairs his quality of life.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Verfassung",
+    "en": "condition / state",
+    "example": "Er befindet sich nach dem Unfall in einem stabilen Zustand.",
+    "example_en": "He is in a stable condition after the accident.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "health and body"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "de": "die Schule",
+    "en": "school",
+    "example": "Die Schule beginnt um acht Uhr.",
+    "example_en": "School starts at eight o'clock.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "lernen",
+    "en": "to learn",
+    "example": "Die Kinder lernen jeden Tag neue Wörter.",
+    "example_en": "The children learn new words every day.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "das Buch",
+    "en": "book",
+    "example": "Ich lese ein deutsches Buch.",
+    "example_en": "I am reading a German book.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Stundenplan",
+    "en": "schedule / timetable",
+    "example": "Hast du schon deinen neuen Stundenplan gesehen?",
+    "example_en": "Have you already seen your new timetable?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "wiederholen",
+    "en": "to repeat / to review",
+    "example": "Wir müssen die Vokabeln für den Test wiederholen.",
+    "example_en": "We need to review the vocabulary for the test.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Note",
+    "en": "grade / mark",
+    "example": "Sie hat eine gute Note in der Prüfung bekommen.",
+    "example_en": "She got a good grade on the exam.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Ratschlag",
+    "en": "advice",
+    "example": "Der Lehrer hat mir einen guten Ratschlag fürs Lernen gegeben.",
+    "example_en": "The teacher gave me good advice for studying.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "sich vorbereiten",
+    "en": "to prepare oneself",
+    "example": "Ich bereite mich intensiv auf die Prüfung vor.",
+    "example_en": "I am preparing intensively for the exam.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "erfolgreich",
+    "en": "successful",
+    "example": "Mit regelmässigem Training war er beim Test erfolgreich.",
+    "example_en": "With regular practice, he was successful in the test.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Bildungspolitik",
+    "en": "educational policy",
+    "example": "Die neuen Reformen in der Bildungspolitik werden kontrovers diskutiert.",
+    "example_en": "The new reforms in educational policy are being controversially discussed.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "widerspiegeln",
+    "en": "to reflect",
+    "example": "Die Testergebnisse widerspiegeln den aktuellen Leistungsstand der Schüler.",
+    "example_en": "The test results reflect the current performance level of the students.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "anspruchsvoll",
+    "en": "demanding / challenging",
+    "example": "Das Seminar an der Universität ist sehr anspruchsvoll.",
+    "example_en": "The seminar at the university is very demanding.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Hunger",
+    "en": "hunger",
+    "example": "Ich habe großen Hunger.",
+    "example_en": "I am very hungry.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "freundlich",
+    "en": "friendly",
+    "example": "Die Kellnerin ist sehr freundlich.",
+    "example_en": "The waitress is very friendly.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "weinen",
+    "en": "to cry",
+    "example": "Das Baby weint laut.",
+    "example_en": "The baby is crying loudly.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "ärgerlich",
+    "en": "annoying / angry",
+    "example": "Das schlechte Wetter ist ärgerlich.",
+    "example_en": "The bad weather is annoying.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "beruhigen",
+    "en": "to calm down",
+    "example": "Du musst dich jetzt beruhigen.",
+    "example_en": "You need to calm down now.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Eigenschaft",
+    "en": "characteristic / trait",
+    "example": "Geduld ist eine wichtige Eigenschaft.",
+    "example_en": "Patience is an important trait.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Enttäuschung",
+    "en": "disappointment",
+    "example": "Die Niederlage war eine große Enttäuschung.",
+    "example_en": "The defeat was a big disappointment.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "einfühlsam",
+    "en": "empathetic",
+    "example": "Sie ist eine sehr einfühlsame Zuhörerin.",
+    "example_en": "She is a very empathetic listener.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "zweifeln",
+    "en": "to doubt",
+    "example": "Er zweifelt an seiner Entscheidung.",
+    "example_en": "He is doubting his decision.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Ambivalenz",
+    "en": "ambivalence",
+    "example": "Er spürt eine gewisse Ambivalenz gegenüber dem Angebot.",
+    "example_en": "He feels a certain ambivalence towards the offer.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "impulsiv",
+    "en": "impulsive",
+    "example": "Ihre impulsive Art führt oft zu Missverständnissen.",
+    "example_en": "Her impulsive nature often leads to misunderstandings.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   },
+   {
+    "de": "die Resilienz",
+    "en": "resilience",
+    "example": "Mentale Resilienz hilft in Krisenzeiten.",
+    "example_en": "Mental resilience helps in times of crisis.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "feelings and personality"
+   }
+  ],
+  "2026-12-11": [
+   {
+    "de": "das Geld",
+    "en": "money",
+    "example": "Ich habe nicht genug Geld.",
+    "example_en": "I do not have enough money.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "kosten",
+    "en": "to cost",
+    "example": "Wie viel kostet dieser Apfel?",
+    "example_en": "How much does this apple cost?",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "teuer",
+    "en": "expensive",
+    "example": "Der Mantel ist zu teuer.",
+    "example_en": "The coat is too expensive.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "das Sonderangebot",
+    "en": "special offer / sale",
+    "example": "Diese Schuhe sind heute im Sonderangebot.",
+    "example_en": "These shoes are on special offer today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "umtauschen",
+    "en": "to exchange / to return",
+    "example": "Kann ich die Hose umtauschen?",
+    "example_en": "Can I exchange these trousers?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Kreditkarte",
+    "en": "credit card",
+    "example": "Kann man hier mit Kreditkarte bezahlen?",
+    "example_en": "Can one pay here with a credit card?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "erschwinglich",
+    "en": "affordable",
+    "example": "Gute Wohnungen müssen für alle Menschen erschwinglich sein.",
+    "example_en": "Good apartments must be affordable for all people.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Rechnung",
+    "en": "bill / invoice",
+    "example": "Könnten wir bitte die Rechnung haben?",
+    "example_en": "Could we please have the bill?",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "verschwenden",
+    "en": "to waste",
+    "example": "Man sollte kein Wasser und keine Lebensmittel verschwenden.",
+    "example_en": "One should not waste water and food.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Inflation",
+    "en": "inflation",
+    "example": "Die hohe Inflation bereitet vielen Verbrauchern große Sorgen.",
+    "example_en": "High inflation is causing great worry for many consumers.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Konsumgesellschaft",
+    "en": "consumer society",
+    "example": "In einer Konsumgesellschaft kaufen die Menschen oft Dinge, die sie nicht brauchen.",
+    "example_en": "In a consumer society, people often buy things they do not need.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "lukrativ",
+    "en": "lucrative / profitable",
+    "example": "Dieses Geschäft erwies sich als äußerst lukrativ.",
+    "example_en": "This business proved to be extremely lucrative.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Mutter",
+    "en": "mother",
+    "example": "Meine Mutter kocht gern.",
+    "example_en": "My mother likes to cook.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "das Wasser",
+    "en": "water",
+    "example": "Ich trinke kaltes Wasser.",
+    "example_en": "I am drinking cold water.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "arbeiten",
+    "en": "to work",
+    "example": "Wir arbeiten heute lange.",
+    "example_en": "We are working long today.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Kollege",
+    "en": "colleague",
+    "example": "Mein Kollege trinkt Kaffee.",
+    "example_en": "My colleague is drinking coffee.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "das Büro",
+    "en": "office",
+    "example": "Er arbeitet im Büro.",
+    "example_en": "He works in the office.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "anrufen",
+    "en": "to call (on the phone)",
+    "example": "Ich muss den Chef anrufen.",
+    "example_en": "I have to call the boss.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Bewerbung",
+    "en": "job application",
+    "example": "Ich habe meine Bewerbung abgeschickt.",
+    "example_en": "I sent off my job application.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "kündigen",
+    "en": "to resign / to quit",
+    "example": "Er hat gestern gekündigt.",
+    "example_en": "He resigned yesterday.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "außerdem",
+    "en": "furthermore / besides",
+    "example": "Der Job ist gut, außerdem verdient man gut.",
+    "example_en": "The job is good, furthermore you earn well.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Beförderung",
+    "en": "promotion",
+    "example": "Er hofft auf eine baldige Beförderung.",
+    "example_en": "He is hoping for a promotion soon.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Entlassung",
+    "en": "dismissal / lay-off",
+    "example": "Die Firma kündigte drohende Entlassungen an.",
+    "example_en": "The company announced impending lay-offs.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Work-Life-Balance",
+    "en": "work-life balance",
+    "example": "Eine gute Work-Life-Balance ist mir wichtig.",
+    "example_en": "A good work-life balance is important to me.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   }
+  ]
+ }
+}
