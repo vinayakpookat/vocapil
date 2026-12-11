@@ -3,14 +3,15 @@ name: Vocabpil
 
 on:
   schedule:
-    # Monday to Saturday
-    - cron: '30 2 * * 1-6'
-    - cron: '30 8 * * 1-6'
-    - cron: '30 14 * * 1-6'
+    # Every day - India Standard Time (IST)
+    # Morning: 8:00 AM
+    - cron: '30 2 * * *'
 
-    # Sunday
-    - cron: '30 3 * * 0'
-    - cron: '0 4 * * 0'
+    # Evening: 6:00 PM
+    - cron: '30 12 * * *'
+
+    # Night: 10:00 PM
+    - cron: '30 16 * * *'
 
   workflow_dispatch:
     inputs:
@@ -37,7 +38,6 @@ jobs:
   send:
     runs-on: ubuntu-latest
 
-    # GitHub Secrets and Variables
     env:
       TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
       CHAT_ID: ${{ secrets.CHAT_ID }}
@@ -46,37 +46,34 @@ jobs:
       GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
 
     steps:
-      # Step 1: Get repository files
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Step 2: Setup Python
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      # Step 3: Install dependencies
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      # Step 4: Verify credentials without exposing them
       - name: Check environment variables
         run: |
           python -c "import os,sys; keys=['TELEGRAM_TOKEN','CHAT_ID','GEMINI_API_KEY']; missing=[k for k in keys if not os.getenv(k)]; print('Missing variables:', ', '.join(missing) if missing else 'None'); sys.exit(1 if missing else 0)"
 
-      # Step 5: Determine which message to send
-      - name: Send Vocabpil message
+      - name: Determine message slot
         env:
-          SLOT: ${{ github.event.inputs.slot || (github.event.schedule == '30 2 * * 1-6' && 'morning') || (github.event.schedule == '30 8 * * 1-6' && 'afternoon') || (github.event.schedule == '30 14 * * 1-6' && 'night') || (github.event.schedule == '30 3 * * 0' && 'sunday_revision') || 'sunday_story' }}
-          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+          SLOT: ${{ github.event.inputs.slot || (github.event.schedule == '30 2 * * *' && 'morning') || (github.event.schedule == '30 12 * * *' && 'afternoon') || 'night' }}
         run: |
-          python vocabpil.py "$SLOT" $FORCE
+          echo "SLOT=$SLOT" >> "$GITHUB_ENV"
 
-      # Step 6: Save generated words to GitHub
-      - name: Save the words that were sent
+      - name: Send Vocabpil message
+        run: |
+          python vocabpil.py "$SLOT" --force
+
+      - name: Save generated vocabulary data
         run: |
           git config user.name "vocabpil-bot"
           git config user.email "vocabpil-bot@users.noreply.github.com"
