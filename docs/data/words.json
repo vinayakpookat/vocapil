@@ -653,6 +653,116 @@
     "slot": "night",
     "topic": "travel and transport"
    }
+  ],
+  "2026-12-12": [
+   {
+    "de": "das Brot",
+    "en": "bread",
+    "example": "Ich kaufe frisches Brot.",
+    "example_en": "I am buying fresh bread.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Schwester",
+    "en": "sister",
+    "example": "Meine Schwester wohnt in Berlin.",
+    "example_en": "My sister lives in Berlin.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "schlafen",
+    "en": "to sleep",
+    "example": "Die Kinder schlafen lange.",
+    "example_en": "The children sleep for a long time.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "der Schmerz",
+    "en": "pain",
+    "example": "Ich habe einen starken Schmerz im Rücken.",
+    "example_en": "I have a strong pain in my back.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "der Fahrplan",
+    "en": "timetable",
+    "example": "Wir müssen den Fahrplan im Internet lesen.",
+    "example_en": "We have to read the timetable on the internet.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "einkaufen",
+    "en": "to shop",
+    "example": "Samstags gehe ich im Supermarkt einkaufen.",
+    "example_en": "On Saturdays I go shopping at the supermarket.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Meinung",
+    "en": "opinion",
+    "example": "Meiner Meinung nach ist das ein großes Problem.",
+    "example_en": "In my opinion, this is a big problem.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "stattdessen",
+    "en": "instead",
+    "example": "Er hat kein Auto gekauft, sondern stattdessen ein Fahrrad.",
+    "example_en": "He didn't buy a car, but a bicycle instead.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "sich beschweren",
+    "en": "to complain",
+    "example": "Der Gast hat sich über das kalte Essen beschwert.",
+    "example_en": "The guest complained about the cold food.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Maßnahme",
+    "en": "measure / action",
+    "example": "Die Regierung plant neue Maßnahmen für den Umweltschutz.",
+    "example_en": "The government is planning new measures for environmental protection.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Chancengleichheit",
+    "en": "equal opportunity",
+    "example": "Chancengleichheit in der Bildung ist ein wichtiges Ziel.",
+    "example_en": "Equal opportunity in education is an important goal.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "culture and society"
+   },
+   {
+    "de": "berücksichtigen",
+    "en": "to take into account / consider",
+    "example": "Wir müssen alle Aspekte bei dieser Entscheidung berücksichtigen.",
+    "example_en": "We must consider all aspects in this decision.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "culture and society"
+   }
   ]
  }
 }
