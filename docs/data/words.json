@@ -870,6 +870,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "family and friends"
+   },
+   {
+    "de": "das Gemüse",
+    "en": "vegetables",
+    "example": "Ich kaufe frisches Gemüse auf dem Markt.",
+    "example_en": "I buy fresh vegetables at the market.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Großeltern",
+    "en": "grandparents",
+    "example": "Meine Großeltern wohnen in Berlin.",
+    "example_en": "My grandparents live in Berlin.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "kochen",
+    "en": "to cook",
+    "example": "Am Sonntag koche ich eine Suppe.",
+    "example_en": "On Sunday I am cooking a soup.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "der Empfang",
+    "en": "reception / front desk",
+    "example": "Bitte melden Sie sich am Empfang an.",
+    "example_en": "Please register at the reception desk.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Kasse",
+    "en": "checkout / cash register",
+    "example": "Wir müssen an der Kasse warten.",
+    "example_en": "We have to wait at the checkout.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "mieten",
+    "en": "to rent",
+    "example": "Wir möchten im Urlaub ein Auto mieten.",
+    "example_en": "We would like to rent a car on vacation.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Tradition",
+    "en": "tradition",
+    "example": "Dieses Fest hat eine lange Tradition in unserer Stadt.",
+    "example_en": "This festival has a long tradition in our city.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Ansicht",
+    "en": "opinion / view",
+    "example": "Meiner Ansicht nach sollten wir mehr für die Umwelt tun.",
+    "example_en": "In my view, we should do more for the environment.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "sich lohnen",
+    "en": "to be worthwhile",
+    "example": "Ein Besuch im Museum lohnt sich wirklich.",
+    "example_en": "A visit to the museum is really worthwhile.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "der Zusammenhalt",
+    "en": "cohesion / solidarity",
+    "example": "In Krisenzeiten ist ein starker gesellschaftlicher Zusammenhalt wichtig.",
+    "example_en": "In times of crisis, strong social cohesion is important.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "die Weltoffenheit",
+    "en": "cosmopolitanism / open-mindedness",
+    "example": "Großstädte zeichnen sich oft durch ihre kulturelle Weltoffenheit aus.",
+    "example_en": "Big cities are often characterized by their cultural open-mindedness.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "culture and society"
+   },
+   {
+    "de": "prägen",
+    "en": "to shape / to characterize",
+    "example": "Verschiedene Bräuche prägen das soziale Leben in dieser Region.",
+    "example_en": "Various customs shape social life in this region.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "culture and society"
    }
   ]
  }
