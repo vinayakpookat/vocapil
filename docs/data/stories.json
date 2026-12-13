@@ -1,5 +1,212 @@
 {
- "stories": {},
+ "stories": {
+  "2026-12-13": {
+   "A1": {
+    "level": "A1",
+    "story": "Heute kocht die Mutter das Gemüse. Meine Schwester ist sehr freundlich. Sie liest ein Buch. Aber das Buch ist teuer und sie hat kein Geld. Sie weint. Ihr Kopf tut weh. Da kommt der Onkel. Er bringt kaltes Wasser. Wir fahren zusammen zum Bahnhof. Ich bin heute sehr müde.",
+    "english": "Today the mother cooks the vegetables. My sister is very friendly. She reads a book. But the book is expensive and she has no money. She cries. Her head hurts. Then the uncle comes. He brings cold water. We travel together to the train station. I am very tired today.",
+    "quiz": [
+     {
+      "q": "What does 'kochen' mean?",
+      "options": [
+       "to sleep",
+       "to cook",
+       "to read"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'teuer' mean?",
+      "options": [
+       "expensive",
+       "cheap",
+       "friendly"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'der Bahnhof' mean?",
+      "options": [
+       "supermarket",
+       "hospital",
+       "train station"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "das Gemüse",
+     "die Schwester",
+     "kochen",
+     "freundlich",
+     "das Buch",
+     "teuer",
+     "die Mutter",
+     "das Geld",
+     "das Wasser",
+     "der Onkel",
+     "fahren",
+     "müde",
+     "weinen",
+     "der Bahnhof",
+     "der Kopf"
+    ]
+   },
+   "A2": {
+    "level": "A2",
+    "story": "Heute wollte ich in der Stadt einkaufen. Zuerst musste ich mit dem Zug fahren und einmal umsteigen. Das Gepäck war schwer und mein Rücken machte Schmerzen. Plötzlich traf ich einen Kollegen. Er konnte mich beruhigen. Zusammen gingen wir in eine Apotheke, weil ich Kopfschmerzen hatte. Ein Arzt wollte mich untersuchen. Danach sahen wir ein tolles Sonderangebot im Laden. Ich kaufte eine Jacke, aber sie war zu klein. Zum Glück konnte ich sie an der Kasse umtauschen. Das war wirklich ärgerlich! Morgen werde ich meine Oma besuchen und in der Uni eine gute Note bekommen.",
+    "english": "Today I wanted to shop in the city. First I had to take the train and transfer once. The luggage was heavy and my back hurt. Suddenly I met a colleague. He was able to calm me down. Together we went to a pharmacy because I had a headache. A doctor wanted to examine me. Afterwards we saw a great special offer in the shop. I bought a jacket, but it was too small. Luckily I could exchange it at the checkout. That was really annoying! Tomorrow I will visit my grandma and get a good grade at university.",
+    "quiz": [
+     {
+      "q": "What does 'umtauschen' mean?",
+      "options": [
+       "to exchange / to return",
+       "to buy quickly",
+       "to pack luggage"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'der Schmerz' mean?",
+      "options": [
+       "the smile",
+       "the pain",
+       "the prize"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'ärgerlich' mean?",
+      "options": [
+       "happy",
+       "expensive",
+       "annoying / angry"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "das Sonderangebot",
+     "umtauschen",
+     "die Note",
+     "die Kasse",
+     "besuchen",
+     "der Kollege",
+     "einkaufen",
+     "die Apotheke",
+     "der Schmerz",
+     "mieten",
+     "das Gepäck",
+     "untersuchen",
+     "beruhigen",
+     "umsteigen",
+     "ärgerlich"
+    ]
+   },
+   "B1": {
+    "level": "B1",
+    "story": "Anna wollte sich auf ein neues Leben vorbereiten und hat ihren Job gekündigt. Einerseits war diese Entscheidung schmerzhaft, andererseits fand sie ihre Arbeit langweilig. Sie schrieb viele Bewerbungen. Manchmal musste sie zweifeln, ob sich das Ganze lohnen würde, denn die Enttäuschung war oft groß, wenn Absagen kamen. Außerdem gab es heute wegen einer Baustelle eine lange Umleitung. Ihre Chefin hatte die Ansicht, dass Loyalität alles ist, und wollte sich beschweren. Glücklicherweise half ein guter Ratschlag von ihrer Mutter. Sie war sehr einfühlsam und erinnerte Anna an die alte Tradition, mutig zu sein.",
+    "english": "Anna wanted to prepare herself for a new life and quit her job. On the one hand, this decision was painful; on the other hand, she found her work boring. She wrote many job applications. Sometimes she had to doubt whether the whole thing would be worthwhile, because the disappointment was often great when rejections came. Furthermore, there was a long detour today because of a construction site. Her boss was of the view that loyalty is everything and wanted to complain. Fortunately, a good piece of advice from her mother helped. She was very empathetic and reminded Anna of the old tradition of being brave.",
+    "quiz": [
+     {
+      "q": "What does 'sich lohnen' mean?",
+      "options": [
+       "to be worthwhile",
+       "to lose something",
+       "to look around"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'einfühlsam' mean?",
+      "options": [
+       "strict",
+       "empathetic",
+       "lazy"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'der Ratschlag' mean?",
+      "options": [
+       "the recipe",
+       "the advice",
+       "the travel guide"
+      ],
+      "answer": 1
+     }
+    ],
+    "used_words": [
+     "sich vorbereiten",
+     "die Tradition",
+     "zweifeln",
+     "die Enttäuschung",
+     "einerseits",
+     "die Ansicht",
+     "kündigen",
+     "sich beschweren",
+     "die Bewerbung",
+     "außerdem",
+     "die Umleitung",
+     "einfühlsam",
+     "sich lohnen",
+     "schmerzhaft",
+     "der Ratschlag"
+    ]
+   },
+   "B2": {
+    "level": "B2",
+    "story": "Die aktuelle Bildungspolitik in unserem Land muss dringend reformiert werden, um echte Chancengleichheit zu garantieren. Durch die steigende Inflation leidet die Konsumgesellschaft, was unseren Alltag stark prägen kann. Wer in seinem anspruchsvollen Beruf erfolgreich sein will, braucht viel Resilienz. Gestern hat mein Chef mich plötzlich versetzen wollen, weil ich eine impulsive Entscheidung traf, ohne die neuen Maßnahmen zu berücksichtigen. Trotzdem versuche ich, eine gute Work-Life-Balance zu wahren, regelmäßig zur Vorsorgeuntersuchung zu gehen und stets Weltoffenheit zu zeigen, um vielleicht bald die langersehnte Beförderung zu erhalten.",
+    "english": "Current educational policy in our country urgently needs to be reformed to guarantee true equal opportunity. Due to rising inflation, the consumer society is suffering, which can strongly shape our everyday life. Anyone who wants to be successful in their demanding profession needs a lot of resilience. Yesterday, my boss suddenly wanted to transfer me because I made an impulsive decision without considering the new measures. Nevertheless, I try to maintain a good work-life-balance, go for regular preventive medical check-ups, and always show open-mindedness in order to perhaps receive the long-awaited promotion soon.",
+    "quiz": [
+     {
+      "q": "Was bedeutet das Wort 'die Bildungspolitik'?",
+      "options": [
+       "educational policy",
+       "equal opportunity",
+       "work-life balance"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was bedeutet das Adjektiv 'anspruchsvoll'?",
+      "options": [
+       "impulsive",
+       "demanding / challenging",
+       "open-minded"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was bedeutet das Wort 'die Vorsorgeuntersuchung'?",
+      "options": [
+       "promotion",
+       "preventive medical check-up",
+       "inflation"
+      ],
+      "answer": 1
+     }
+    ],
+    "used_words": [
+     "die Chancengleichheit",
+     "die Bildungspolitik",
+     "die Work-Life-Balance",
+     "impulsiv",
+     "die Maßnahme",
+     "anspruchsvoll",
+     "die Inflation",
+     "die Vorsorgeuntersuchung",
+     "die Weltoffenheit",
+     "versetzen",
+     "die Resilienz",
+     "die Konsumgesellschaft",
+     "prägen",
+     "berücksichtigen",
+     "die Beförderung"
+    ]
+   }
+  }
+ },
  "revisions": {
   "2026-12-13": {
    "date": "2026-12-13",
