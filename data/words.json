@@ -979,6 +979,116 @@
     "slot": "night",
     "topic": "culture and society"
    }
+  ],
+  "2026-12-14": [
+   {
+    "de": "die Jacke",
+    "en": "jacket",
+    "example": "Ich trage heute eine warme Jacke.",
+    "example_en": "I am wearing a warm jacket today.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "das Hemd",
+    "en": "shirt",
+    "example": "Er sucht ein weißes Hemd für die Arbeit.",
+    "example_en": "He is looking for a white shirt for work.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "anziehen",
+    "en": "to put on (clothes)",
+    "example": "Bitte zieh deine Schuhe an!",
+    "example_en": "Please put on your shoes!",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "der Rock",
+    "en": "skirt",
+    "example": "Sie trägt im Sommer gerne einen leichten Rock.",
+    "example_en": "She likes wearing a light skirt in summer.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "der Schal",
+    "en": "scarf",
+    "example": "Im Winter brauche ich einen warmen Schal.",
+    "example_en": "In winter I need a warm scarf.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "waschen",
+    "en": "to wash",
+    "example": "Ich muss meine schmutzigen Kleider waschen.",
+    "example_en": "I have to wash my dirty clothes.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "der Kleiderschrank",
+    "en": "wardrobe",
+    "example": "Mein Kleiderschrank ist voll mit alten Hosen.",
+    "example_en": "My wardrobe is full of old trousers.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Mode",
+    "en": "fashion",
+    "example": "Moderne Mode wechselt in jedem Jahr.",
+    "example_en": "Modern fashion changes every year.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "anziehend",
+    "en": "appealing / attractive",
+    "example": "Dieses elegante Kleid finde ich sehr anziehend.",
+    "example_en": "I find this elegant dress very appealing.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Textilindustrie",
+    "en": "textile industry",
+    "example": "Die globale Textilindustrie steht oft in der Kritik.",
+    "example_en": "The global textile industry is often under criticism.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Stoffqualität",
+    "en": "fabric quality",
+    "example": "Beim Kauf achte ich besonders auf die Stoffqualität.",
+    "example_en": "When buying, I pay special attention to the fabric quality.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "clothes"
+   },
+   {
+    "de": "verdeutlichen",
+    "en": "to clarify / to illustrate",
+    "example": "Das neue Design soll den Wandel der Marke verdeutlichen.",
+    "example_en": "The new design is meant to illustrate the brand's shift.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "clothes"
+   }
   ]
  }
 }
