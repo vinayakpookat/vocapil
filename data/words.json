@@ -1088,6 +1088,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "clothes"
+   },
+   {
+    "de": "das Display",
+    "en": "display / screen",
+    "example": "Das Display von meinem Smartphone ist kaputt.",
+    "example_en": "The display of my smartphone is broken.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Nutzer",
+    "en": "user",
+    "example": "Diese App hat viele aktive Nutzer.",
+    "example_en": "This app has many active users.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "klicken",
+    "en": "to click",
+    "example": "Du musst auf diesen blauen Button klicken.",
+    "example_en": "You have to click on this blue button.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "herunterladen",
+    "en": "to download",
+    "example": "Ich möchte mir dieses Album herunterladen.",
+    "example_en": "I would like to download this album.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Bildschirm",
+    "en": "screen / monitor",
+    "example": "Schau bitte auf den Bildschirm.",
+    "example_en": "Please look at the screen.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "löschen",
+    "en": "to delete",
+    "example": "Du kannst diese alte Nachricht einfach löschen.",
+    "example_en": "You can simply delete this old message.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Blog",
+    "en": "blog",
+    "example": "Sie schreibt jede Woche einen neuen Blog über Technik.",
+    "example_en": "She writes a new tech blog every week.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Nachrichten",
+    "en": "news",
+    "example": "Ich höre jeden Morgen im Internet die Nachrichten.",
+    "example_en": "I listen to the news on the internet every morning.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "geteilt",
+    "en": "shared",
+    "example": "Das Video wurde tausendmal in sozialen Netzwerken geteilt.",
+    "example_en": "The video was shared a thousand times on social networks.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Benutzeroberfläche",
+    "en": "user interface",
+    "example": "Die neue Benutzeroberfläche wirkt sehr modern und übersichtlich.",
+    "example_en": "The new user interface looks very modern and clear.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Datenschutzbestimmungen",
+    "en": "privacy policy / data protection regulations",
+    "example": "Man sollte vor der Registrierung die Datenschutzbestimmungen lesen.",
+    "example_en": "One should read the privacy policy before registering.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "manipulieren",
+    "en": "to manipulate",
+    "example": "Digitale Bilder lassen sich heutzutage leicht manipulieren.",
+    "example_en": "Digital images can be easily manipulated nowadays.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
    }
   ]
  }
