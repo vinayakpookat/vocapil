@@ -1196,6 +1196,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "technology and media"
+   },
+   {
+    "de": "das Bein",
+    "en": "leg",
+    "example": "Das Bein tut mir weh.",
+    "example_en": "My leg hurts.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "der Zahn",
+    "en": "tooth",
+    "example": "Ich putze jeden Tag meine Zähne.",
+    "example_en": "I brush my teeth every day.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "hustem",
+    "en": "to cough",
+    "example": "Das Kind hustet die ganze Nacht.",
+    "example_en": "The child coughs all night.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "der Husten",
+    "en": "cough",
+    "example": "Gegen diesen Husten hilft warmer Tee.",
+    "example_en": "Warm tea helps against this cough.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Praxis",
+    "en": "medical practice / doctor's office",
+    "example": "Die Ärztin öffnet ihre Praxis um acht Uhr.",
+    "example_en": "The female doctor opens her practice at eight o'clock.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "heilen",
+    "en": "to heal / to cure",
+    "example": "Die Wunde wird schnell heilen.",
+    "example_en": "The wound will heal quickly.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Genesung",
+    "en": "recovery",
+    "example": "Wir wünschen dir eine schnelle Genesung.",
+    "example_en": "We wish you a speedy recovery.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "schonen",
+    "en": "to spare / to rest (oneself)",
+    "example": "Du musst dich ein paar Tage lang schonen.",
+    "example_en": "You need to rest for a few days.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Behandlung",
+    "en": "treatment",
+    "example": "Die medizinische Behandlung dauert zwei Wochen.",
+    "example_en": "The medical treatment takes two weeks.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Belastbarkeit",
+    "en": "resilience / capacity to bear stress",
+    "example": "Chronischer Stress reduziert die körperliche Belastbarkeit.",
+    "example_en": "Chronic stress reduces physical resilience.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "lindern",
+    "en": "to alleviate / to relieve",
+    "example": "Diese Salbe kann den Juckreiz effektiv lindern.",
+    "example_en": "This ointment can effectively relieve itching.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "ansteckend",
+    "en": "contagious / infectious",
+    "example": "Die Infektion ist hochgradig ansteckend.",
+    "example_en": "The infection is highly contagious.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
    }
   ]
  }
