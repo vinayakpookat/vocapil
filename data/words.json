@@ -1305,6 +1305,116 @@
     "slot": "night",
     "topic": "health and body"
    }
+  ],
+  "2026-12-15": [
+   {
+    "de": "der Stuhl",
+    "en": "chair",
+    "example": "Der Stuhl steht am Tisch.",
+    "example_en": "The chair is by the table.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "trinken",
+    "en": "to drink",
+    "example": "Ich trinke gerne Orangensaft.",
+    "example_en": "I like to drink orange juice.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Milch",
+    "en": "milk",
+    "example": "Die Milch steht im Kühlschrank.",
+    "example_en": "The milk is in the fridge.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Chef",
+    "en": "boss",
+    "example": "Der Chef lobt seine Mitarbeiter.",
+    "example_en": "The boss praises his employees.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "verdienen",
+    "en": "to earn",
+    "example": "Man kann in diesem Beruf gut Geld verdienen.",
+    "example_en": "You can earn good money in this profession.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Urlaub",
+    "en": "vacation",
+    "example": "Im August nehme ich zwei Wochen Urlaub.",
+    "example_en": "In August I am taking two weeks of vacation.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Gehaltserhöhung",
+    "en": "pay raise",
+    "example": "Er hat beim Chef nach einer Gehaltserhöhung gefragt.",
+    "example_en": "He asked the boss for a pay raise.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Überstunde",
+    "en": "overtime hour",
+    "example": "Wegen des großen Projekts musste sie viele Überstunden machen.",
+    "example_en": "Because of the big project, she had to work a lot of overtime.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "engagiert",
+    "en": "committed / dedicated",
+    "example": "Eine engagierte Mitarbeiterin bekommt oft neue Verantwortung.",
+    "example_en": "A dedicated employee often gets new responsibility.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Aufstiegschance",
+    "en": "career advancement opportunity",
+    "example": "In diesem internationalen Unternehmen gibt es hervorragende Aufstiegschancen.",
+    "example_en": "There are excellent career advancement opportunities in this international company.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Umstrukturierung",
+    "en": "restructuring",
+    "example": "Die geplante Umstrukturierung des Betriebs sorgt für Unruhe unter den Angestellten.",
+    "example_en": "The planned restructuring of the company is causing unease among the employees.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "delegieren",
+    "en": "to delegate",
+    "example": "Eine führungskräftige Person muss lernen, Aufgaben effektiv zu delegieren.",
+    "example_en": "A person in a leadership role must learn to delegate tasks effectively.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   }
   ]
  }
 }
