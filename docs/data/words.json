@@ -1414,6 +1414,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "work and jobs"
+   },
+   {
+    "de": "das Fieber",
+    "en": "fever",
+    "example": "Das Kind hat hohes Fieber.",
+    "example_en": "The child has a high fever.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "der Bauch",
+    "en": "belly",
+    "example": "Mein Bauch tut mir weh.",
+    "example_en": "My belly hurts.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Tablette",
+    "en": "pill",
+    "example": "Ich nehme eine Tablette gegen die Schmerzen.",
+    "example_en": "I take a pill against the pain.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Wunde",
+    "en": "wound",
+    "example": "Die Krankenschwester verbindet die Wunde.",
+    "example_en": "The nurse bandages the wound.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Grippe",
+    "en": "flu",
+    "example": "Im Winter haben viele Menschen Grippe.",
+    "example_en": "In winter many people have the flu.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "das Pflaster",
+    "en": "plaster",
+    "example": "Klebe dir ein Pflaster auf den Finger.",
+    "example_en": "Put a plaster on your finger.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Allergie",
+    "en": "allergy",
+    "example": "Wegen meiner Allergie niese ich oft im Frühling.",
+    "example_en": "Because of my allergy, I sneeze often in spring.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Ernährung",
+    "en": "nutrition",
+    "example": "Eine ausgewogene Ernährung ist wichtig für das Wohlbefinden.",
+    "example_en": "A balanced diet is important for well-being.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "sich erholen",
+    "en": "to recover",
+    "example": "Nach der Operation muss er sich im Krankenhaus erholen.",
+    "example_en": "After the surgery he has to recover in the hospital.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Symptomatik",
+    "en": "symptomatology",
+    "example": "Die Symptomatik dieser Krankheit ist sehr komplex.",
+    "example_en": "The symptomatology of this disease is very complex.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "chronisch",
+    "en": "chronic",
+    "example": "Er leidet seit Jahren an chronischen Rückenschmerzen.",
+    "example_en": "He has been suffering from chronic back pain for years.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "präventiv",
+    "en": "preventive",
+    "example": "Diese Maßnahmen wurden zum präventiven Gesundheitsschutz ergriffen.",
+    "example_en": "These measures were taken for preventive health protection.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
    }
   ]
  }
