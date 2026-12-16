@@ -1523,6 +1523,116 @@
     "slot": "night",
     "topic": "health and body"
    }
+  ],
+  "2026-12-16": [
+   {
+    "de": "die Sonne",
+    "en": "sun",
+    "example": "Die Sonne scheint heute hell.",
+    "example_en": "The sun is shining brightly today.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Regen",
+    "en": "rain",
+    "example": "Wir brauchen einen Schirm bei diesem Regen.",
+    "example_en": "We need an umbrella in this rain.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "kalt",
+    "en": "cold",
+    "example": "Im Winter ist das Wetter oft kalt.",
+    "example_en": "In winter, the weather is often cold.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Wind",
+    "en": "wind",
+    "example": "Der starke Wind bläst die Blätter von den Bäumen.",
+    "example_en": "The strong wind is blowing the leaves off the trees.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "bewölkt",
+    "en": "cloudy",
+    "example": "Der Himmel ist heute den ganzen Tag bewölkt.",
+    "example_en": "The sky is cloudy all day today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "das Gewitter",
+    "en": "thunderstorm",
+    "example": "Wegen dem Gewitter bleiben wir zu Hause.",
+    "example_en": "We are staying home because of the thunderstorm.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Vorhersage",
+    "en": "forecast",
+    "example": "Laut der Wettervorhersage soll es morgen stürmen.",
+    "example_en": "According to the weather forecast, it is supposed to storm tomorrow.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "mild",
+    "en": "mild",
+    "example": "Für den Monat November ist das Wetter ungewöhnlich mild.",
+    "example_en": "The weather is unusually mild for the month of November.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "schneien",
+    "en": "to snow",
+    "example": "Es hat die ganze Nacht ununterbrochen geschneit.",
+    "example_en": "It snowed continuously all night.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Dürre",
+    "en": "drought",
+    "example": "Die anhaltende Dürre schadet der Landwirtschaft enorm.",
+    "example_en": "The prolonged drought is causing enormous damage to agriculture.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Niederschlag",
+    "en": "precipitation",
+    "example": "In dieser Region gab es in den letzten Wochen kaum Niederschlag.",
+    "example_en": "There has hardly been any precipitation in this region over the past weeks.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "stürmisch",
+    "en": "stormy",
+    "example": "Auf dem offenen Meer kann das Wasser sehr stürmisch werden.",
+    "example_en": "The water can become very stormy on the open sea.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   }
   ]
  }
 }
