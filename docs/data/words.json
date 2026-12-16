@@ -1740,6 +1740,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "weather and nature"
+   },
+   {
+    "de": "das Ticket",
+    "en": "ticket",
+    "example": "Ich kaufe das Ticket am Schalter.",
+    "example_en": "I am buying the ticket at the counter.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "der Bus",
+    "en": "bus",
+    "example": "Der Bus fährt p internalType ab.",
+    "example_en": "The bus departs on time.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "ankommen",
+    "en": "to arrive",
+    "example": "Wann kommen wir in Berlin an?",
+    "example_en": "When do we arrive in Berlin?",
+    "level": "A1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "der Flug",
+    "en": "flight",
+    "example": "Der Flug nach Rom dauert zwei Stunden.",
+    "example_en": "The flight to Rome takes two hours.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Verspätung",
+    "en": "delay",
+    "example": "Wegen des Regens hat der Zug Verspätung.",
+    "example_en": "Due to the rain, the train has a delay.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "buchen",
+    "en": "to book",
+    "example": "Wir möchten ein Hotelzimmer buchen.",
+    "example_en": "We would like to book a hotel room.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Verbindung",
+    "en": "connection",
+    "example": "Es gibt eine direkte Verbindung nach München.",
+    "example_en": "There is a direct connection to Munich.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Reiseroute",
+    "en": "travel itinerary",
+    "example": "Wir müssen unsere Reiseroute wegen des Wetters ändern.",
+    "example_en": "We have to change our travel itinerary because of the weather.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "unterwegs",
+    "en": "on the way",
+    "example": "Ich bin gerade unterwegs zum Flughafen.",
+    "example_en": "I am currently on my way to the airport.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Fortbewegung",
+    "en": "locomotion / getting around",
+    "example": "Öffentliche Fortbewegung schont die Umwelt.",
+    "example_en": "Public transportation protects the environment.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Auswirkung",
+    "en": "impact / effect",
+    "example": "Streiks im Verkehr haben große Auswirkungen auf Pendler.",
+    "example_en": "Strikes in transport have major impacts on commuters.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Pünktlichkeit",
+    "en": "punctuality",
+    "example": "Von der Bahn wird mehr Pünktlichkeit erwartet.",
+    "example_en": "More punctuality is expected from the railway.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "travel and transport"
    }
   ]
  }
