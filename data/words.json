@@ -1632,6 +1632,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "weather and nature"
+   },
+   {
+    "de": "die Katze",
+    "en": "cat",
+    "example": "Die Katze schläft auf dem Sofa.",
+    "example_en": "The cat is sleeping on the sofa.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Tisch",
+    "en": "table",
+    "example": "Der Tisch ist aus Holz.",
+    "example_en": "The table is made of wood.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "das Haus",
+    "en": "house",
+    "example": "Unser Haus hat einen schönen Garten.",
+    "example_en": "Our house has a nice garden.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Schnee",
+    "en": "snow",
+    "example": "Im Winter gibt es oft viel Schnee.",
+    "example_en": "In winter there is often a lot of snow.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Wolke",
+    "en": "cloud",
+    "example": "Schau mal, da oben ist eine große weiße Wolke.",
+    "example_en": "Look, up there is a big white cloud.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "das Wetter",
+    "en": "weather",
+    "example": "Wie ist das Wetter heute?",
+    "example_en": "How is the weather today?",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Natur",
+    "en": "nature",
+    "example": "Am Wochenende gehe ich gerne in die Natur.",
+    "example_en": "At the weekend I like going out into nature.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Wald",
+    "en": "forest",
+    "example": "Wir machen oft einen Spaziergang im Wald.",
+    "example_en": "We often take a walk in the forest.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Pflanze",
+    "en": "plant",
+    "example": "Diese Pflanze braucht viel Wasser und Licht.",
+    "example_en": "This plant needs a lot of water and light.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Biodiversität",
+    "en": "biodiversity",
+    "example": "Der Schutz der Biodiversität ist für das Ökosystem essenziell.",
+    "example_en": "The protection of biodiversity is essential for the ecosystem.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Nachhaltigkeit",
+    "en": "sustainability",
+    "example": "Immer mehr Unternehmen legen Wert auf Nachhaltigkeit.",
+    "example_en": "More and more companies value sustainability.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "das Ökosystem",
+    "en": "ecosystem",
+    "example": "Klimaveränderungen können ein empfindliches Ökosystem zerstören.",
+    "example_en": "Climate changes can destroy a sensitive ecosystem.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
    }
   ]
  }
