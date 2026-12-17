@@ -1849,6 +1849,116 @@
     "slot": "night",
     "topic": "travel and transport"
    }
+  ],
+  "2026-12-17": [
+   {
+    "de": "die Tasse",
+    "en": "cup",
+    "example": "Ich trinke Tee aus der Tasse.",
+    "example_en": "I drink tea from the cup.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "das Ei",
+    "en": "egg",
+    "example": "Zum Frühstück esse ich ein Ei.",
+    "example_en": "I eat an egg for breakfast.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "öffnen",
+    "en": "to open",
+    "example": "Bitte öffnen Sie das Fenster.",
+    "example_en": "Please open the window.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Betrieb",
+    "en": "company, business",
+    "example": "Mein Vater arbeitet in einem großen Betrieb.",
+    "example_en": "My father works in a large company.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Post",
+    "en": "post office, mail",
+    "example": "Ich muss zur Post gehen und ein Paket schicken.",
+    "example_en": "I have to go to the post office and send a package.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "putzen",
+    "en": "to clean",
+    "example": "Samstags muss ich das ganze Haus putzen.",
+    "example_en": "On Saturdays I have to clean the whole house.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Vollzeit",
+    "en": "full-time",
+    "example": "Nach dem Studium möchte sie in Vollzeit arbeiten.",
+    "example_en": "After her studies she wants to work full-time.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Teilzeit",
+    "en": "part-time",
+    "example": "Er arbeitet in Teilzeit, um mehr Zeit für die Familie zu haben.",
+    "example_en": "He works part-time to have more time for family.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "überlegen",
+    "en": "to consider, to think over",
+    "example": "Ich überlege, ob ich den Job wechseln soll.",
+    "example_en": "I am considering whether I should change my job.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Qualifikation",
+    "en": "qualification",
+    "example": "Für diese verantwortungsvolle Position fehlen mir die nötigen Qualifikationen.",
+    "example_en": "I lack the necessary qualifications for this responsible position.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Frist",
+    "en": "deadline, time limit",
+    "example": "Wir müssen unbedingt die strenge Frist für das Projekt einhalten.",
+    "example_en": "We must strictly adhere to the deadline for the project.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "befördern",
+    "en": "to promote",
+    "example": "Nach fünf erfolgreichen Jahren wurde sie endlich zur Abteilungsleiterin befördert.",
+    "example_en": "After five successful years, she was finally promoted to head of department.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "work and jobs"
+   }
   ]
  }
 }
