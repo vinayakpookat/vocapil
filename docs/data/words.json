@@ -1958,6 +1958,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "work and jobs"
+   },
+   {
+    "de": "die Torte",
+    "en": "cake",
+    "example": "Wir essen eine Torte zum Geburtstag.",
+    "example_en": "We are eating a cake for the birthday.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Vater",
+    "en": "father",
+    "example": "Mein Vater kocht heute Abend.",
+    "example_en": "My father is cooking tonight.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "lesen",
+    "en": "to read",
+    "example": "Ich lese gerne ein Buch.",
+    "example_en": "I like reading a book.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Agentur",
+    "en": "agency",
+    "example": "Sie arbeitet in einer Design-Agentur.",
+    "example_en": "She works in a design agency.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Termin",
+    "en": "appointment",
+    "example": "Ich habe morgen einen wichtigen Termin.",
+    "example_en": "I have an important appointment tomorrow.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "bezahlen",
+    "en": "to pay",
+    "example": "Kann ich mit Karte bezahlen?",
+    "example_en": "Can I pay by card?",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Abteilung",
+    "en": "department",
+    "example": "Er leitet die Marketing-Abteilung.",
+    "example_en": "He manages the marketing department.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Konferenz",
+    "en": "conference",
+    "example": "Die Konferenz findet nächste Woche statt.",
+    "example_en": "The conference takes place next week.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "verhandeln",
+    "en": "to negotiate",
+    "example": "Wir müssen über das Gehalt verhandeln.",
+    "example_en": "We need to negotiate about the salary.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Entlohnung",
+    "en": "remuneration / pay",
+    "example": "Die Entlohnung für diese Stelle ist überdurchschnittlich.",
+    "example_en": "The remuneration for this position is above average.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Wertschätzung",
+    "en": "appreciation / recognition",
+    "example": "Mitarbeiter erwarten heute mehr Wertschätzung von ihren Vorgesetzten.",
+    "example_en": "Employees expect more appreciation from their superiors today.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "optimieren",
+    "en": "to optimize",
+    "example": "Wir müssen die internen Abläufe optimieren.",
+    "example_en": "We need to optimize the internal processes.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "work and jobs"
    }
   ]
  }
