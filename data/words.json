@@ -2066,6 +2066,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "work and jobs"
+   },
+   {
+    "de": "der Hund",
+    "en": "the dog",
+    "example": "Der Hund läuft im Garten.",
+    "example_en": "The dog runs in the garden.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "klein",
+    "en": "small",
+    "example": "Der Fisch ist sehr klein.",
+    "example_en": "The fish is very small.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "spielen",
+    "en": "to play",
+    "example": "Die Kinder spielen draußen im Park.",
+    "example_en": "The children play outside in the park.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Fluss",
+    "en": "the river",
+    "example": "Der Fluss fließt durch die Stadt.",
+    "example_en": "The river flows through the city.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Berg",
+    "en": "the mountain",
+    "example": "Im Winter ist der Berg voller Schnee.",
+    "example_en": "In winter the mountain is full of snow.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "scheinen",
+    "en": "to shine",
+    "example": "Heute scheint die Sonne sehr warm.",
+    "example_en": "Today the sun is shining very warmly.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Hitze",
+    "en": "the heat",
+    "example": "Wegen der großen Hitze bleiben viele Menschen zu Hause.",
+    "example_en": "Because of the great heat, many people stay at home.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "trocken",
+    "en": "dry",
+    "example": "Der Boden ist nach dem Sommer sehr trocken.",
+    "example_en": "The ground is very dry after the summer.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "wehen",
+    "en": "to blow (wind)",
+    "example": "Ein starker Wind weht durch die engen Straßen.",
+    "example_en": "A strong wind is blowing through the narrow streets.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Artenvielfalt",
+    "en": "the biodiversity",
+    "example": "Die Artenvielfalt in diesem tropischen Gebiet ist gefährdet.",
+    "example_en": "Biodiversity in this tropical area is endangered.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Dürreperiode",
+    "en": "the drought period",
+    "example": "Eine lange Dürreperiode schädigt die Ernte der Bauern.",
+    "example_en": "A long drought period damages the farmers' harvest.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "artenreich",
+    "en": "rich in species",
+    "example": "Dieses Naturschutzgebiet ist besonders artenreich.",
+    "example_en": "This nature reserve is particularly rich in species.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "weather and nature"
    }
   ]
  }
