@@ -2175,6 +2175,116 @@
     "slot": "night",
     "topic": "weather and nature"
    }
+  ],
+  "2026-12-18": [
+   {
+    "de": "die Tür",
+    "en": "door",
+    "example": "Bitte schließen Sie die Tür.",
+    "example_en": "Please close the door.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "das Heft",
+    "en": "notebook",
+    "example": "Schreiben Sie das in Ihr Heft.",
+    "example_en": "Write that in your notebook.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "fragen",
+    "en": "to ask",
+    "example": "Der Schüler möchte etwas fragen.",
+    "example_en": "The student wants to ask something.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Bleistift",
+    "en": "pencil",
+    "example": "Hast du einen Bleistift für den Test?",
+    "example_en": "Do you have a pencil for the test?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "erklären",
+    "en": "to explain",
+    "example": "Kannst du mir diese Grammatikregel erklären?",
+    "example_en": "Can you explain this grammar rule to me?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "das Wörterbuch",
+    "en": "dictionary",
+    "example": "Im Unterricht benutzen wir oft ein Wörterbuch.",
+    "example_en": "In class, we often use a dictionary.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Klassenarbeit",
+    "en": "test / written exam",
+    "example": "Nächste Woche schreiben wir eine schwere Klassenarbeit in Mathe.",
+    "example_en": "Next week we are writing a difficult math test.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "bestehen",
+    "en": "to pass (an exam)",
+    "example": "Er hat die Prüfung zum Glück bestanden.",
+    "example_en": "Fortunately, he passed the exam.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "währenddessen",
+    "en": "meanwhile / in the meantime",
+    "example": "Der Lehrer las den Text vor, und währenddessen machten wir Notizen.",
+    "example_en": "The teacher read the text aloud, and meanwhile we took notes.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Lernmethode",
+    "en": "learning method",
+    "example": "Effektive Lernmethoden sind entscheidend für den akademischen Erfolg.",
+    "example_en": "Effective learning methods are crucial for academic success.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "wissbegierig",
+    "en": "inquisitive / eager to learn",
+    "example": "Ein wissbegieriger Geist stellt kontinuierlich kritische Fragen.",
+    "example_en": "An inquisitive mind continually asks critical questions.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "vermitteln",
+    "en": "to convey / to impart",
+    "example": "Gute Pädagogen verstehen es, komplexe Inhalte verständlich zu vermitteln.",
+    "example_en": "Good educators know how to convey complex content comprehensibly.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   }
   ]
  }
 }
