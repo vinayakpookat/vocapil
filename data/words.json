@@ -2284,6 +2284,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "school and learning"
+   },
+   {
+    "de": "die Suppe",
+    "en": "soup",
+    "example": "Die Suppe ist heiß.",
+    "example_en": "The soup is hot.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "der Käse",
+    "en": "cheese",
+    "example": "Ich esse gerne Käse.",
+    "example_en": "I like eating cheese.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "schmecken",
+    "en": "to taste",
+    "example": "Das Essen schmeckt gut.",
+    "example_en": "The food tastes good.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "das Gericht",
+    "en": "dish / meal",
+    "example": "Dieses Gericht ist typisch für die Region.",
+    "example_en": "This dish is typical of the region.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "zubereiten",
+    "en": "to prepare (food)",
+    "example": "Ich möchte das Abendessen selbst zubereiten.",
+    "example_en": "I would like to prepare dinner myself.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "frisch",
+    "en": "fresh",
+    "example": "Wir kaufen jeden Tag frisches Obst.",
+    "example_en": "We buy fresh fruit every day.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "verzichten",
+    "en": "to renounce / to do without",
+    "example": "Manchmal muss man auf Süßigkeiten verzichten.",
+    "example_en": "Sometimes you have to do without sweets.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "schätzen",
+    "en": "to appreciate / to value",
+    "example": "Ich schätze gute Zutaten beim Kochen.",
+    "example_en": "I appreciate good ingredients when cooking.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "verzehren",
+    "en": "to consume (food)",
+    "example": "Produkte sollten schnell verzehrt werden.",
+    "example_en": "Products should be consumed quickly.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "die Esskultur",
+    "en": "culinary culture / dining culture",
+    "example": "Die regionale Esskultur hat eine lange Geschichte.",
+    "example_en": "The regional culinary culture has a long history.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "schlemmen",
+    "en": "to feast / to indulge",
+    "example": "Am Wochenende darf man auch mal richtig schlemmen.",
+    "example_en": "At the weekend, one is allowed to really indulge in feasting.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "köstlich",
+    "en": "delicious / exquisite",
+    "example": "Das Dessert war eine köstliche Überraschung.",
+    "example_en": "The dessert was a delicious surprise.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
    }
   ]
  }
