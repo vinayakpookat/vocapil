@@ -2393,6 +2393,116 @@
     "slot": "night",
     "topic": "food and drink"
    }
+  ],
+  "2026-12-19": [
+   {
+    "de": "das Kind",
+    "en": "child",
+    "example": "Das Kind spielt im Garten.",
+    "example_en": "The child is playing in the garden.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "sprechen",
+    "en": "to speak",
+    "example": "Ich spreche ein bisschen Deutsch.",
+    "example_en": "I speak a little German.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "groß",
+    "en": "big / tall",
+    "example": "Mein Bruder ist sehr groß.",
+    "example_en": "My brother is very tall.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Brief",
+    "en": "letter",
+    "example": "Ich schreibe einen Brief an meine Oma.",
+    "example_en": "I am writing a letter to my grandma.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "das Geschenk",
+    "en": "gift / present",
+    "example": "Vielen Dank für das tolle Geschenk!",
+    "example_en": "Thank you very much for the great present!",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "fernsehen",
+    "en": "to watch TV",
+    "example": "Am Abend sehe ich gerne fern.",
+    "example_en": "In the evening I like to watch TV.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Datei",
+    "en": "file (digital)",
+    "example": "Du kannst die Datei per E-Mail senden.",
+    "example_en": "You can send the file via email.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Tastatur",
+    "en": "keyboard",
+    "example": "Meine neue Tastatur hat beleuchtete Tasten.",
+    "example_en": "My new keyboard has illuminated keys.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "recherchieren",
+    "en": "to research",
+    "example": "Ich muss für das Projekt im Internet recherchieren.",
+    "example_en": "I have to research on the internet for the project.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Benachrichtigung",
+    "en": "notification",
+    "example": "Ich habe auf meinem Smartphone viele Benachrichtigungen.",
+    "example_en": "I have many notifications on my smartphone.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Glaubwürdigkeit",
+    "en": "credibility",
+    "example": "Online-Medien müssen ihre Glaubwürdigkeit oft verteidigen.",
+    "example_en": "Online media often have to defend their credibility.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "manipulativ",
+    "en": "manipulative",
+    "example": "Manche Algorithmen in sozialen Medien wirken sehr manipulativ.",
+    "example_en": "Some algorithms in social media appear very manipulative.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   }
   ]
  }
 }
