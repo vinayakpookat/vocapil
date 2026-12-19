@@ -2502,6 +2502,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "technology and media"
+   },
+   {
+    "de": "das Bett",
+    "en": "bed",
+    "example": "Das Bett ist sehr bequem.",
+    "example_en": "The bed is very comfortable.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Lampe",
+    "en": "lamp",
+    "example": "Die Lampe steht auf dem Nachttisch.",
+    "example_en": "The lamp is on the bedside table.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "das Sofa",
+    "en": "sofa",
+    "example": "Wir sitzen auf dem Sofa.",
+    "example_en": "We are sitting on the sofa.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "einrichten",
+    "en": "to furnish / to decorate",
+    "example": "Sie möchten ihre neue Wohnung gemütlich einrichten.",
+    "example_en": "They want to furnish their new apartment comfortably.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "der Umzug",
+    "en": "move / relocation",
+    "example": "Der Umzug findet am Wochenende statt.",
+    "example_en": "The move is taking place at the weekend.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Miete",
+    "en": "rent",
+    "example": "Die Miete für die Garage ist ziemlich hoch.",
+    "example_en": "The rent for the garage is quite high.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Raumaufteilung",
+    "en": "room layout / floor plan",
+    "example": "Die Raumaufteilung dieser Etage gefällt mir sehr gut.",
+    "example_en": "I really like the room layout of this floor.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "zusätzlich",
+    "en": "additionally / extra",
+    "example": "Für den Keller wird eine zusätzliche Gebühr erhoben.",
+    "example_en": "An additional fee is charged for the basement.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Renovierung",
+    "en": "renovation",
+    "example": "Die Renovierung des Altbaus hat mehrere Monate gedauert.",
+    "example_en": "The renovation of the old building took several months.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Wohnverhältnisse",
+    "en": "living conditions",
+    "example": "Durch den Umzug haben sich ihre Wohnverhältnisse deutlich verbessert.",
+    "example_en": "Their living conditions have improved significantly as a result of the move.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Zweckmäßigkeit",
+    "en": "utility / practicality",
+    "example": "Bei modernen Möbeln steht oft die Zweckmäßigkeit im Vordergrund.",
+    "example_en": "With modern furniture, practicality is often the primary focus.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "subventionieren",
+    "en": "to subsidize",
+    "example": "Die Stadt möchte den barrierefreien Umbau von Wohnungen subventionieren.",
+    "example_en": "The city wants to subsidize the barrier-free conversion of apartments.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "home and furniture"
    }
   ]
  }
