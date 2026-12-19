@@ -2610,6 +2610,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "home and furniture"
+   },
+   {
+    "de": "das Fleisch",
+    "en": "meat",
+    "example": "Ich esse gerne Fleisch.",
+    "example_en": "I like eating meat.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "der Fisch",
+    "en": "fish",
+    "example": "Der Fisch schmeckt gut.",
+    "example_en": "The fish tastes good.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "das Salz",
+    "en": "salt",
+    "example": "Bitte gib mir das Salz.",
+    "example_en": "Please give me the salt.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "die Bäckerei",
+    "en": "bakery",
+    "example": "Ich kaufe Brötchen in der Bäckerei.",
+    "example_en": "I buy bread rolls at the bakery.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "das Geflügel",
+    "en": "poultry",
+    "example": "Im Supermarkt gibt es frisches Geflügel.",
+    "example_en": "There is fresh poultry at the supermarket.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "das Getreide",
+    "en": "grain / cereal",
+    "example": "Dieses Brot wird aus gesundem Getreide gebacken.",
+    "example_en": "This bread is baked from healthy grain.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "schließlich",
+    "en": "finally / after all",
+    "example": "Wir haben uns schließlich für das italienische Restaurant entschieden.",
+    "example_en": "We finally decided on the Italian restaurant.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "verursachen",
+    "en": "to cause",
+    "example": "Zu viel Zucker kann gesundheitliche Probleme verursachen.",
+    "example_en": "Too much sugar can cause health problems.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "trotzdem",
+    "en": "nevertheless / nonetheless",
+    "example": "Das Gericht war scharf, aber trotzdem sehr lecker.",
+    "example_en": "The dish was spicy, but nevertheless very delicious.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "die Lebensmittelverschwendung",
+    "en": "food waste",
+    "example": "Supermärkte suchen nach Wegen, um die Lebensmittelverschwendung zu reduzieren.",
+    "example_en": "Supermarkets are looking for ways to reduce food waste.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "kennzeichnen",
+    "en": "to label / to mark",
+    "example": "Allergene müssen auf der Verpackung deutlich gekennzeichnet sein.",
+    "example_en": "Allergens must be clearly labeled on the packaging.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
+   },
+   {
+    "de": "die Massentierhaltung",
+    "en": "factory farming",
+    "example": "Viele Verbraucher kritisieren die Bedingungen in der Massentierhaltung.",
+    "example_en": "Many consumers criticize the conditions in factory farming.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "food and drink"
    }
   ]
  }
