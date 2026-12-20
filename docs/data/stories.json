@@ -205,6 +205,212 @@
      "die Beförderung"
     ]
    }
+  },
+  "2026-12-20": {
+   "A1": {
+    "level": "A1",
+    "story": "Es ist kalt und der Regen fällt. Thomas kommt an das große Haus. Er öffnet die Tür. Sein Vater sitzt auf dem Stuhl und trinkt Wasser. Thomas legt die Jacke auf das Sofa. Auf dem Tisch stehen Fisch, Fleisch und Salz. Das Display vom Handy zeigt das Wetter.",
+    "english": "It is cold and the rain is falling. Thomas arrives at the big house. He opens the door. His father sits on the chair and drinks water. Thomas puts the jacket on the sofa. On the table are fish, meat, and salt. The display of the mobile phone shows the weather.",
+    "quiz": [
+     {
+      "q": "What does 'kalt' mean?",
+      "options": [
+       "cold",
+       "warm",
+       "big"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'die Tür' mean?",
+      "options": [
+       "window",
+       "door",
+       "house"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'das Fleisch' mean?",
+      "options": [
+       "fish",
+       "salt",
+       "meat"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "das Sofa",
+     "das Salz",
+     "der Stuhl",
+     "groß",
+     "ankommen",
+     "die Tür",
+     "der Fisch",
+     "die Jacke",
+     "das Haus",
+     "das Display",
+     "kalt",
+     "trinken",
+     "das Fleisch",
+     "der Regen",
+     "der Vater"
+    ]
+   },
+   "A2": {
+    "level": "A2",
+    "story": "Heute ist das Wetter sehr schlecht und mein Chef hat eine große Verspätung. Wegen dem Umzug in die neue Wohnung bin ich müde. Ich muss mein Zimmer noch einrichten und den neuen Schal und einen Rock herunterladen... nein, im Internet bestellen! Zuerst gehe ich in die Bäckerei, um frisches Brot zu kaufen. Dann möchte ich das Abendessen zubereiten. Am Nachmittag gehe ich zum Fluss spazieren. Dort verletze ich mich am Fuß, aber ein Pflaster wird mich schnell heilen. Morgen beginnt wieder der Betrieb in unserer Firma.",
+    "english": "Today the weather is very bad and my boss has a big delay. Because of the move to the new apartment I am tired. I still have to furnish my room and download the new scarf and a skirt... no, order them on the internet! First I go to the bakery to buy fresh bread. Then I want to prepare dinner. In the afternoon I go for a walk by the river. There I hurt my foot, but a plaster will heal me quickly. Tomorrow the business in our company starts again.",
+    "quiz": [
+     {
+      "q": "What does 'das Wetter' mean?",
+      "options": [
+       "weather",
+       "water",
+       "winter"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'die Bäckerei' mean?",
+      "options": [
+       "library",
+       "bakery",
+       "hospital"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'heilen' mean?",
+      "options": [
+       "to hide",
+       "to help",
+       "to heal"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "zubereiten",
+     "heilen",
+     "das Wetter",
+     "frisch",
+     "das Pflaster",
+     "der Umzug",
+     "der Fluss",
+     "der Betrieb",
+     "die Verspätung",
+     "einrichten",
+     "die Bäckerei",
+     "der Chef",
+     "herunterladen",
+     "der Schal",
+     "der Rock"
+    ]
+   },
+   "B1": {
+    "level": "B1",
+    "story": "Draußen begann es zu schneien, aber Anna saß im warmen Wohnzimmer und dachte an die Renovierung ihrer Wohnung. Sie war eine engagierte Bloggerin und schrieb über gesunde Ernährung und die Natur. Heute musste sie überlegen, ob sie ein neues Projekt starten sollte. Sie wollte im Internet recherchieren, welche Pflanze bei einer Allergie anziehend und sicher für Katzen ist. Nach einer langen Überstunde im Büro hatte sie einen geteilten Traum von einem eigenen Garten. Sie musste noch mit dem Vermieter verhandeln, aber ihre Leidenschaft für die Mode und grüne Themen blieb stark.",
+    "english": "Outside it began to snow, but Anna sat in the warm living room and thought about the renovation of her apartment. She was a dedicated blogger and wrote about healthy nutrition and nature. Today she had to consider whether she should start a new project. She wanted to research on the internet which plant is appealing and safe for cats in case of an allergy. After a long overtime hour at the office, she had a shared dream of her own garden. She still had to negotiate with the landlord, but her passion for fashion and green topics remained strong.",
+    "quiz": [
+     {
+      "q": "What does 'engagiert' mean?",
+      "options": [
+       "tired",
+       "committed",
+       "confused"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'recherchieren' mean?",
+      "options": [
+       "to research",
+       "to relax",
+       "to complain"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'die Überstunde' mean?",
+      "options": [
+       "lunch break",
+       "overtime hour",
+       "vacation day"
+      ],
+      "answer": 1
+     }
+    ],
+    "used_words": [
+     "die Mode",
+     "überlegen",
+     "die Allergie",
+     "engagiert",
+     "die Pflanze",
+     "die Natur",
+     "die Ernährung",
+     "recherchieren",
+     "anziehend",
+     "geteilt",
+     "die Überstunde",
+     "schneien",
+     "verhandeln",
+     "der Blog",
+     "die Renovierung"
+    ]
+   },
+   "B2": {
+    "level": "B2",
+    "story": "Nach einer stürmischen Nacht dachte Anna über ihre Arbeit in der Textilindustrie nach. Die chronisch schlechte Entlohnung und die oft mangelhafte Stoffqualität vermittelten ihr das Gefühl, dass ihre Glaubwürdigkeit litt. Daher beschloss sie, die Aufgaben klug zu delegieren und sich für den Umweltschutz einzusetzen. Sie wollte helfen, die Folgen des Klimawandels zu lindern, wie etwa die schwere Dürreperiode, die das lokale Ökosystem bedrohte. Besonders wichtig war ihr der Erhalt der einst artenreichen Natur. Sie kritisierte die Massentierhaltung, die der Artenvielfalt stark schadete. Zuhause öffnete sie schließlich ihre intuitive Benutzeroberfläche am Laptop, um Spenden für den Naturschutz zu sammeln.",
+    "english": "After a stormy night, Anna thought about her work in the textile industry. The chronically poor pay and the often inadequate fabric quality gave her the feeling that her credibility was suffering. Therefore, she decided to delegate tasks wisely and advocate for environmental protection. She wanted to help alleviate the consequences of climate change, such as the severe drought period that threatened the local ecosystem. Preserving once species-rich nature was particularly important to her. She criticized factory farming, which severely harmed biodiversity. At home, she finally opened the intuitive user interface on her laptop to collect donations for nature conservation.",
+    "quiz": [
+     {
+      "q": "Was bedeutet 'die Entlohnung'?",
+      "options": [
+       "remuneration / pay",
+       "fabric quality",
+       "user interface"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Was bedeutet 'lindern'?",
+      "options": [
+       "to delegate",
+       "to alleviate / to relieve",
+       "to convey"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Was bedeutet 'die Artenvielfalt'?",
+      "options": [
+       "factory farming",
+       "drought period",
+       "the biodiversity"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "die Artenvielfalt",
+     "die Glaubwürdigkeit",
+     "vermitteln",
+     "die Entlohnung",
+     "lindern",
+     "die Textilindustrie",
+     "die Dürreperiode",
+     "die Massentierhaltung",
+     "delegieren",
+     "die Stoffqualität",
+     "das Ökosystem",
+     "chronisch",
+     "artenreich",
+     "stürmisch",
+     "die Benutzeroberfläche"
+    ]
+   }
   }
  },
  "revisions": {
