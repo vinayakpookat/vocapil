@@ -2828,6 +2828,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "time and daily routine"
+   },
+   {
+    "de": "das Fenster",
+    "en": "window",
+    "example": "Das Fenster ist offen.",
+    "example_en": "The window is open.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Wand",
+    "en": "wall",
+    "example": "Die Wand ist weiß.",
+    "example_en": "The wall is white.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "das Zimmer",
+    "en": "room",
+    "example": "Mein Zimmer ist gemütlich.",
+    "example_en": "My room is cozy.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "der Teppich",
+    "en": "rug / carpet",
+    "example": "Der blaue Teppich liegt im Wohnzimmer.",
+    "example_en": "The blue rug is in the living room.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "das Regal",
+    "en": "shelf / bookcase",
+    "example": "Die Bücher stehen im Regal.",
+    "example_en": "The books are on the shelf.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Heizung",
+    "en": "heater / heating",
+    "example": "Im Winter ist die Heizung an.",
+    "example_en": "In winter the heating is on.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Schublade",
+    "en": "drawer",
+    "example": "Der Schlüssel liegt in der oberen Schublade.",
+    "example_en": "The key is in the top drawer.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "der Vorhang",
+    "en": "curtain",
+    "example": "Wir müssen neue Vorhänge kaufen.",
+    "example_en": "We need to buy new curtains.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "aufhängen",
+    "en": "to hang up",
+    "example": "Kannst du das Bild an der Wand aufhängen?",
+    "example_en": "Can you hang the picture on the wall?",
+    "level": "B1",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Einrichtung",
+    "en": "furnishing / interior design",
+    "example": "Die moderne Einrichtung der Wohnung gefällt mir gut.",
+    "example_en": "I really like the modern furnishings of the apartment.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Wohnfläche",
+    "en": "living space / area",
+    "example": "Das Haus hat eine Wohnfläche von 120 Quadratmetern.",
+    "example_en": "The house has a living area of 120 square meters.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "umgestalten",
+    "en": "to redesign / remodel",
+    "example": "Sie möchten ihr Wohnzimmer komplett umgestalten.",
+    "example_en": "They want to completely redesign their living room.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "home and furniture"
    }
   ]
  }
