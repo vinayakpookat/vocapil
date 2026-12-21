@@ -2719,6 +2719,116 @@
     "slot": "night",
     "topic": "food and drink"
    }
+  ],
+  "2026-12-21": [
+   {
+    "de": "die Uhr",
+    "en": "clock / watch",
+    "example": "Die Uhr hängt an der Wand.",
+    "example_en": "The clock hangs on the wall.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "früh",
+    "en": "early",
+    "example": "Ich stehe jeden Tag früh auf.",
+    "example_en": "I get up early every day.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "spät",
+    "en": "late",
+    "example": "Es ist schon sehr spät.",
+    "example_en": "It is already very late.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "der Wecker",
+    "en": "alarm clock",
+    "example": "Mein Wecker klingelt um sechs Uhr.",
+    "example_en": "My alarm clock rings at six o'clock.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "aufstehen",
+    "en": "to get up",
+    "example": "Ich muss heute früher aufstehen.",
+    "example_en": "I have to get up earlier today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "duschen",
+    "en": "to shower",
+    "example": "Nach dem Aufstehen gehe ich duschen.",
+    "example_en": "After getting up I go take a shower.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "der Alltag",
+    "en": "daily routine / everyday life",
+    "example": "Mein Alltag ist oft ziemlich stressig.",
+    "example_en": "My daily routine is often quite stressful.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "gewöhnlich",
+    "en": "usual / usually",
+    "example": "Gewöhnlich trinke ich keinen Alkohol.",
+    "example_en": "Usually I don't drink alcohol.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "einteilen",
+    "en": "to schedule / to divide up",
+    "example": "Man muss sich die Zeit gut einteilen.",
+    "example_en": "You have to manage your time well.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "die Zeitverschwendung",
+    "en": "waste of time",
+    "example": "Stundenlanges Warten empfinde ich als reine Zeitverschwendung.",
+    "example_en": "Waiting for hours feels like a complete waste of time to me.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "zeitsparend",
+    "en": "time-saving",
+    "example": "Online-Shopping ist für viele Menschen sehr zeitsparend.",
+    "example_en": "Online shopping is very time-saving for many people.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   },
+   {
+    "de": "effizient",
+    "en": "efficient",
+    "example": "Um produktiv zu bleiben, muss man seine Aufgaben effizient strukturieren.",
+    "example_en": "To stay productive, one must structure their tasks efficiently.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "time and daily routine"
+   }
   ]
  }
 }
