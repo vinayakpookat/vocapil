@@ -3154,6 +3154,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "clothes"
+   },
+   {
+    "de": "der Bruder",
+    "en": "brother",
+    "example": "Mein Bruder wohnt in Berlin.",
+    "example_en": "My brother lives in Berlin.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "schreiben",
+    "en": "to write",
+    "example": "Sie schreibt einen Brief.",
+    "example_en": "She is writing a letter.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Zahl",
+    "en": "number",
+    "example": "Nennen Sie bitte eine Zahl.",
+    "example_en": "Please name a number.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Pass",
+    "en": "passport",
+    "example": "Vergiss deinen Pass nicht für die Reise.",
+    "example_en": "Don't forget your passport for the trip.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "gestern",
+    "en": "yesterday",
+    "example": "Gestern war das Wetter sehr schön.",
+    "example_en": "Yesterday the weather was very nice.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "das Smartphone",
+    "en": "smartphone",
+    "example": "Ich habe ein neues Smartphone gekauft.",
+    "example_en": "I bought a new smartphone.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "stattfinden",
+    "en": "to take place",
+    "example": "Das Konzert findet im Stadtzentrum statt.",
+    "example_en": "The concert is taking place in the city center.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Erfahrung",
+    "en": "experience",
+    "example": "Für diesen Job braucht man viel Erfahrung.",
+    "example_en": "You need a lot of experience for this job.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Festplatte",
+    "en": "hard drive",
+    "example": "Meine externe Festplatte ist leider kaputt.",
+    "example_en": "Unfortunately, my external hard drive is broken.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Voraussetzung",
+    "en": "requirement, prerequisite",
+    "example": "Gute Sprachkenntnisse sind eine wichtige Voraussetzung.",
+    "example_en": "Good language skills are an important prerequisite.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "beeinflussen",
+    "en": "to influence",
+    "example": "Soziale Medien können unsere Meinung stark beeinflussen.",
+    "example_en": "Social media can strongly influence our opinion.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Debatte",
+    "en": "debate",
+    "example": "Die Debatte über künstliche Intelligenz dauert an.",
+    "example_en": "The debate about artificial intelligence continues.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
    }
   ]
  }
