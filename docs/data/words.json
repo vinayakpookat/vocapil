@@ -3046,6 +3046,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "hobbies and free time"
+   },
+   {
+    "de": "der Pullover",
+    "en": "sweater",
+    "example": "Der blaue Pullover ist warm.",
+    "example_en": "The blue sweater is warm.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Hose",
+    "en": "pants",
+    "example": "Ich suche eine neue Hose.",
+    "example_en": "I am looking for new pants.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "kurz",
+    "en": "short",
+    "example": "Dieser Rock ist mir zu kurz.",
+    "example_en": "This skirt is too short for me.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "der Gürtel",
+    "en": "belt",
+    "example": "Dieser Ledergürtel passt perfekt zu der Hose.",
+    "example_en": "This leather belt goes perfectly with the pants.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Mütze",
+    "en": "beanie / cap",
+    "example": "Im Winter trage ich immer eine warme Mütze.",
+    "example_en": "In winter I always wear a warm beanie.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "bügeln",
+    "en": "to iron",
+    "example": "Ich muss vor der Arbeit noch mein Hemd bügeln.",
+    "example_en": "I still have to iron my shirt before work.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "sich verkleiden",
+    "en": "to dress up / to wear a costume",
+    "example": "Zu Karneval verkleiden sich viele Menschen gerne.",
+    "example_en": "At carnival, many people like to dress up.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "auffällig",
+    "en": "flashy / conspicuous",
+    "example": "Diese gelbe Bluse ist mir ein bisschen zu auffällig.",
+    "example_en": "This yellow blouse is a bit too flashy for me.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Modeerscheinung",
+    "en": "fad / passing trend",
+    "example": "Löcher in Jeans waren früher nur eine Modeerscheinung.",
+    "example_en": "Ripped jeans used to be just a passing trend.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Verarbeitungsqualität",
+    "en": "manufacturing quality / craftsmanship",
+    "example": "Der Mantel ist teuer, aber die Verarbeitungsqualität ist exzellent.",
+    "example_en": "The coat is expensive, but the manufacturing quality is excellent.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "maßgeschneidert",
+    "en": "tailor-made",
+    "example": "Er trägt zu offiziellen Anlässen nur maßgeschneiderte Anzüge.",
+    "example_en": "He only wears tailor-made suits for official occasions.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Wegwerfgesellschaft",
+    "en": "throwaway society",
+    "example": "Günstige Fast Fashion fördert leider unsere Wegwerfgesellschaft.",
+    "example_en": "Cheap fast fashion unfortunately promotes our throwaway society.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
    }
   ]
  }
