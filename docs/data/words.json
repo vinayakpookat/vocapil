@@ -2937,6 +2937,116 @@
     "slot": "night",
     "topic": "home and furniture"
    }
+  ],
+  "2026-12-22": [
+   {
+    "de": "malen",
+    "en": "to paint / to draw",
+    "example": "Ich male gern in meiner Freizeit.",
+    "example_en": "I like to paint in my free time.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "das Lied",
+    "en": "the song",
+    "example": "Das Lied ist sehr schön.",
+    "example_en": "The song is very beautiful.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "hören",
+    "en": "to listen / to hear",
+    "example": "Wir hören oft Musik am Abend.",
+    "example_en": "We often listen to music in the evening.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "basteln",
+    "en": "to craft / to do DIY",
+    "example": "Am Wochenende bastele ich gerne Modelle.",
+    "example_en": "On the weekend I like to make models.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "die Ausstellung",
+    "en": "the exhibition",
+    "example": "Wir besuchen heute eine Kunstausstellung.",
+    "example_en": "We are visiting an art exhibition today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "fotografieren",
+    "en": "to take photographs",
+    "example": "Er fotografiert am liebsten in der Natur.",
+    "example_en": "He prefers taking photos in nature.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "ausprobieren",
+    "en": "to try out",
+    "example": "Ich möchte im Urlaub eine neue Sportart ausprobieren.",
+    "example_en": "I would like to try out a new sport on vacation.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "die Kreativität",
+    "en": "the creativity",
+    "example": "Malen fördert die Kreativität im Alltag.",
+    "example_en": "Painting promotes creativity in everyday life.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "spannend",
+    "en": "exciting / gripping",
+    "example": "Das Buch über die Geschichte finde ich sehr spannend.",
+    "example_en": "I find the book about history very exciting.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "die Leidenschaft",
+    "en": "the passion",
+    "example": "Fotografie ist für ihn mehr als nur ein Hobby, es ist eine Leidenschaft.",
+    "example_en": "Photography is more than just a hobby for him, it is a passion.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "abwechslungsreich",
+    "en": "varied / diverse",
+    "example": "Eine abwechslungsreiche Freizeitgestaltung ist wichtig für die mentale Gesundheit.",
+    "example_en": "A varied leisure activity is important for mental health.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   },
+   {
+    "de": "fördern",
+    "en": "to promote / to foster",
+    "example": "Kulturelle Projekte sollen den gesellschaftlichen Zusammenhalt fördern.",
+    "example_en": "Cultural projects are intended to promote social cohesion.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "hobbies and free time"
+   }
   ]
  }
 }
