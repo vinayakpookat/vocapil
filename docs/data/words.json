@@ -3263,6 +3263,116 @@
     "slot": "night",
     "topic": "technology and media"
    }
+  ],
+  "2026-12-23": [
+   {
+    "de": "die Wiese",
+    "en": "meadow",
+    "example": "Die Wiese ist grün.",
+    "example_en": "The meadow is green.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Ast",
+    "en": "branch",
+    "example": "Der Ast ist lang.",
+    "example_en": "The branch is long.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "das Blatt",
+    "en": "leaf",
+    "example": "Das Blatt fällt herunter.",
+    "example_en": "The leaf falls down.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Blüte",
+    "en": "blossom",
+    "example": "Die Blüte riecht gut.",
+    "example_en": "The blossom smells good.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Strauch",
+    "en": "bush",
+    "example": "Im Garten steht ein großer Strauch.",
+    "example_en": "There is a big bush in the garden.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Wurzel",
+    "en": "root",
+    "example": "Die Wurzel ist tief im Boden.",
+    "example_en": "The root is deep in the ground.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Aussicht",
+    "en": "view",
+    "example": "Von hier oben hat man eine tolle Aussicht.",
+    "example_en": "From up here you have a great view.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Bach",
+    "en": "stream",
+    "example": "Ein kleiner Bach fließt durch das Tal.",
+    "example_en": "A small stream flows through the valley.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "schattig",
+    "en": "shady",
+    "example": "Im Sommer sitzen wir gerne an einem schattigen Platz.",
+    "example_en": "In summer we like to sit in a shady spot.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Gezeiten",
+    "en": "tides",
+    "example": "Die Gezeiten bestimmen den Rhythmus an der Küste.",
+    "example_en": "The tides determine the rhythm on the coast.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Horizont",
+    "en": "horizon",
+    "example": "Die Sonne verschwand langsam hinter dem Horizont.",
+    "example_en": "The sun slowly disappeared behind the horizon.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Wildnis",
+    "en": "wilderness",
+    "example": "Viele Tierarten überleben nur in unberührter Wildnis.",
+    "example_en": "Many animal species only survive in untouched wilderness.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   }
   ]
  }
 }
