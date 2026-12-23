@@ -3372,6 +3372,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "weather and nature"
+   },
+   {
+    "de": "die Seite",
+    "en": "page",
+    "example": "Bitte öffnen Sie Seite zehn.",
+    "example_en": "Please open page ten.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "antworten",
+    "en": "to answer",
+    "example": "Der Schüler antwortet schnell.",
+    "example_en": "The student answers quickly.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "schwierig",
+    "en": "difficult",
+    "example": "Die Aufgabe ist ein bisschen schwierig.",
+    "example_en": "The task is a bit difficult.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Hausaufgabe",
+    "en": "homework",
+    "example": "Ich mache am Nachmittag meine Hausaufgabe.",
+    "example_en": "I do my homework in the afternoon.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Mitschüler",
+    "en": "classmate (male)",
+    "example": "Mein Mitschüler leiht mir einen Kuli.",
+    "example_en": "My classmate lends me a ballpoint pen.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "verstehen",
+    "en": "to understand",
+    "example": "Ich verstehe die Grammatik noch nicht ganz.",
+    "example_en": "I don't quite understand the grammar yet.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Klassenstufe",
+    "en": "grade / school year level",
+    "example": "Welche Klassenstufe besuchst du zurzeit?",
+    "example_en": "Which grade are you currently in?",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "fortschrittlich",
+    "en": "progressive / advanced",
+    "example": "Unsere Schule nutzt sehr fortschrittliche Methoden.",
+    "example_en": "Our school uses very advanced methods.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "sich anstrengen",
+    "en": "to make an effort / to try hard",
+    "example": "Man muss sich anstrengen, um gute Noten zu bekommen.",
+    "example_en": "You have to make an effort to get good grades.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Wissensvermittlung",
+    "en": "transmission of knowledge / education delivery",
+    "example": "Moderne Pädagogik setzt auf interaktive Wissensvermittlung.",
+    "example_en": "Modern pedagogy focuses on interactive transmission of knowledge.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Leistungsbereitschaft",
+    "en": "readiness to perform / motivation",
+    "example": "Der Kurs erfordert eine hohe Leistungsbereitschaft.",
+    "example_en": "The course requires a high level of motivation and readiness to perform.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "school and learning"
+   },
+   {
+    "de": "hinterfragen",
+    "en": "to question / to scrutinize",
+    "example": "Universitäten lehren uns, Informationen kritisch zu hinterfragen.",
+    "example_en": "Universities teach us to question information critically.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "school and learning"
    }
   ]
  }
