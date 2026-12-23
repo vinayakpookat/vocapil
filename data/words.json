@@ -3480,6 +3480,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "school and learning"
+   },
+   {
+    "de": "kaufen",
+    "en": "to buy",
+    "example": "Wir kaufen Äpfel im Supermarkt.",
+    "example_en": "We buy apples at the supermarket.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "helfen",
+    "en": "to help",
+    "example": "Kannst du mir bitte helfen?",
+    "example_en": "Can you please help me?",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "gut",
+    "en": "good",
+    "example": "Das Buch ist wirklich gut.",
+    "example_en": "The book is really good.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Nachricht",
+    "en": "message",
+    "example": "Ich habe dir gestern eine Nachricht geschickt.",
+    "example_en": "I sent you a message yesterday.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "passwort",
+    "en": "password",
+    "example": "Bitte gib dein Passwort ein.",
+    "example_en": "Please enter your password.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "schnell",
+    "en": "fast",
+    "example": "Das Internet ist heute sehr schnell.",
+    "example_en": "The internet is very fast today.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Privatsphäre",
+    "en": "privacy",
+    "example": "Soziale Medien gefährden oft unsere Privatsphäre.",
+    "example_en": "Social media often endangers our privacy.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "konsumieren",
+    "en": "to consume",
+    "example": "Viele Jugendliche konsumieren täglich viele Stunden Medien.",
+    "example_en": "Many young people consume media for many hours daily.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "aktuell",
+    "en": "current / up to date",
+    "example": "Die aktuellen Nachrichten informieren über neue KI-Modelle.",
+    "example_en": "The current news reports on new AI models.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Digitalisierung",
+    "en": "digitalization",
+    "example": "Die Digitalisierung verändert unsere Arbeitswelt rasant.",
+    "example_en": "Digitalization is rapidly changing our working world.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Fehlinformation",
+    "en": "misinformation",
+    "example": "Im Internet verbreitet sich eine Fehlinformation oft blitzschnell.",
+    "example_en": "Misinformation often spreads lightning fast on the internet.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "verifizieren",
+    "en": "to verify",
+    "example": "Man sollte Fakten im Netz immer sorgfältig verifizieren.",
+    "example_en": "One should always carefully verify facts on the web.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
    }
   ]
  }
