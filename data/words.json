@@ -3589,6 +3589,116 @@
     "slot": "night",
     "topic": "technology and media"
    }
+  ],
+  "2026-12-24": [
+   {
+    "de": "zeichnen",
+    "en": "to draw",
+    "example": "Die Kinder zeichnen ein Bild.",
+    "example_en": "The children are drawing a picture.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "das Klassenzimmer",
+    "en": "classroom",
+    "example": "Das Klassenzimmer ist hell.",
+    "example_en": "The classroom is bright.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "zuhören",
+    "en": "to listen",
+    "example": "Die Schüler müssen gut zuhören.",
+    "example_en": "The students must listen well.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Schultüte",
+    "en": "school cone (given to children on their first day of school)",
+    "example": "Zur Einschulung bekommt jedes Kind eine Schultüte.",
+    "example_en": "Every child gets a school cone for their first day of school.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "abschreiben",
+    "en": "to copy (from the board)",
+    "example": "Wir müssen die Sätze von der Tafel abschreiben.",
+    "example_en": "We have to copy the sentences from the board.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Pause",
+    "en": "break / recess",
+    "example": "In der Pause spielen wir im Hof.",
+    "example_en": "During the break we play in the courtyard.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Lebenslauf",
+    "en": "resume / CV",
+    "example": "Für das Praktikum muss ich einen Lebenslauf schreiben.",
+    "example_en": "I have to write a resume for the internship.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Klassenkonferenz",
+    "en": "teachers' meeting / class council",
+    "example": "Morgen findet eine wichtige Klassenkonferenz statt.",
+    "example_en": "An important class council meeting is taking place tomorrow.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Nachhilfe",
+    "en": "tutoring",
+    "example": "Weil Mathe schwer ist, nehme ich Nachhilfe.",
+    "example_en": "Because math is difficult, I am taking tutoring.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "die Kompetenz",
+    "en": "competence / skill",
+    "example": "Digitale Kompetenzen sind im modernen Unterricht unerlässlich.",
+    "example_en": "Digital skills are essential in modern teaching.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "der Lehrplan",
+    "en": "curriculum",
+    "example": "Das Ministerium hat den Lehrplan für das Fach Geschichte aktualisiert.",
+    "example_en": "The ministry has updated the curriculum for history.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   },
+   {
+    "de": "evaluieren",
+    "en": "to evaluate",
+    "example": "Die Schulleitung möchte die neuen Lehrmethoden evaluieren.",
+    "example_en": "The school management wants to evaluate the new teaching methods.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "school and learning"
+   }
   ]
  }
 }
