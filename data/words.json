@@ -3698,6 +3698,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "school and learning"
+   },
+   {
+    "de": "blau",
+    "en": "blue",
+    "example": "Der Himmel ist blau.",
+    "example_en": "The sky is blue.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Baum",
+    "en": "tree",
+    "example": "Der Baum ist grün.",
+    "example_en": "The tree is green.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "hell",
+    "en": "bright / light",
+    "example": "Das Zimmer ist hell.",
+    "example_en": "The room is bright.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Ausflug",
+    "en": "trip / excursion",
+    "example": "Wir machen am Wochenende einen Ausflug in die Berge.",
+    "example_en": "We are taking a trip to the mountains on the weekend.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Blumen",
+    "en": "flowers",
+    "example": "Im Frühling blühen viele Blumen im Park.",
+    "example_en": "In spring, many flowers bloom in the park.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "gießen",
+    "en": "to water (plants)",
+    "example": "Du musst die Blumen auf dem Balkon gießen.",
+    "example_en": "You have to water the flowers on the balcony.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "schützen",
+    "en": "to protect",
+    "example": "Wir müssen die Umwelt besser schützen.",
+    "example_en": "We need to protect the environment better.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Nebel",
+    "en": "fog",
+    "example": "Im Herbst gibt morgens oft dichten Nebel.",
+    "example_en": "In autumn, there is often dense fog in the morning.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "verschmutzen",
+    "en": "to pollute",
+    "example": "Fabriken dürfen das Wasser nicht verschmutzen.",
+    "example_en": "Factories must not pollute the water.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Klimawandel",
+    "en": "climate change",
+    "example": "Der Klimawandel hat gravierende Auswirkungen auf die Landwirtschaft.",
+    "example_en": "Climate change has severe impacts on agriculture.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "nachhaltig",
+    "en": "sustainable",
+    "example": "Unternehmen müssen in nachhaltige Energien investieren.",
+    "example_en": "Companies must invest in sustainable energies.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Überschwemmung",
+    "en": "flood / flooding",
+    "example": "Nach dem starken Dauerregen kam es zu schweren Überschwemmungen.",
+    "example_en": "After the heavy continuous rain, severe flooding occurred.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "weather and nature"
    }
   ]
  }
