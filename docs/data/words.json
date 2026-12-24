@@ -3806,6 +3806,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "weather and nature"
+   },
+   {
+    "de": "krank",
+    "en": "sick",
+    "example": "Heute bleibe ich im Bett, weil ich krank bin.",
+    "example_en": "Today I am staying in bed because I am sick.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "atmen",
+    "en": "to breathe",
+    "example": "Tief einatmen und ausatmen.",
+    "example_en": "Breathe in deeply and breathe out.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "das Auge",
+    "en": "eye",
+    "example": "Sie hat blaue Augen.",
+    "example_en": "She has blue eyes.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "schwach",
+    "en": "weak",
+    "example": "Nach der Grippe fühle ich mich noch sehr schwach.",
+    "example_en": "After the flu, I still feel very weak.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "das Rezept",
+    "en": "prescription",
+    "example": "Die Ärztin schreibt mir ein Rezept für die Medikamente.",
+    "example_en": "The female doctor is writing me a prescription for the medication.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "husten",
+    "en": "to cough",
+    "example": "Seit gestern muss ich viel husten.",
+    "example_en": "Since yesterday I have to cough a lot.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "verschreiben",
+    "en": "to prescribe",
+    "example": "Der Mediziner hat mir ein starkes Schmerzmittel verschrieben.",
+    "example_en": "The medical doctor prescribed me a strong painkiller.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Vorsorge",
+    "en": "prevention / precautionary care",
+    "example": "Regelmäßige Vorsorge ist wichtig für ein gesundes Leben.",
+    "example_en": "Regular preventative care is important for a healthy life.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Beschwerde",
+    "en": "complaint / symptom",
+    "example": "Haben Sie diese gesundheitlichen Beschwerden schon länger?",
+    "example_en": "Have you had these health complaints for a longer time?",
+    "level": "B1",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Regeneration",
+    "en": "regeneration / recovery",
+    "example": "Nach dem intensiven Training ist eine gute Regeneration essenziell.",
+    "example_en": "After intense training, good recovery is essential.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Immunität",
+    "en": "immunity",
+    "example": "Eine ausgewogene Ernährung stärkt die natürliche Immunität des Körpers.",
+    "example_en": "A balanced diet strengthens the body's natural immunity.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
+   },
+   {
+    "de": "therapieren",
+    "en": "to treat medically",
+    "example": "Chronische Krankheiten müssen interdisziplinär therapiert werden.",
+    "example_en": "Chronic diseases must be treated with an interdisciplinary approach.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "health and body"
    }
   ]
  }
