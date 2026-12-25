@@ -4132,6 +4132,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "technology and media"
+   },
+   {
+    "de": "die Banane",
+    "en": "banana",
+    "example": "Die Banane ist gelb.",
+    "example_en": "The banana is yellow.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "neu",
+    "en": "new",
+    "example": "Das Auto ist neu.",
+    "example_en": "The car is new.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "das Foto",
+    "en": "photo",
+    "example": "Ich mache ein Foto.",
+    "example_en": "I am taking a photo.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Batterie",
+    "en": "battery",
+    "example": "Die Batterie vom Handy ist leer.",
+    "example_en": "The cell phone battery is empty.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "drucken",
+    "en": "to print",
+    "example": "Kannst du das Dokument drucken?",
+    "example_en": "Can you print the document?",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "laut",
+    "en": "loud",
+    "example": "Die Musik ist zu laut.",
+    "example_en": "The music is too loud.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Speicher",
+    "en": "storage / memory",
+    "example": "Mein Smartphone hat keinen freien Speicher mehr.",
+    "example_en": "My smartphone has no free storage left.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Akku",
+    "en": "rechargeable battery",
+    "example": "Der Akku hält leider nicht sehr lange.",
+    "example_en": "Unfortunately, the battery does not last very long.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "aufladen",
+    "en": "to charge",
+    "example": "Ich muss mein Tablet am Abend aufladen.",
+    "example_en": "I need to charge my tablet in the evening.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Schnittstelle",
+    "en": "interface",
+    "example": "Diese Software bietet eine flexible Schnittstelle für Entwickler.",
+    "example_en": "This software offers a flexible interface for developers.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Verschlüsselung",
+    "en": "encryption",
+    "example": "Eine sichere Verschlüsselung schützt persönliche Daten im Netz.",
+    "example_en": "Secure encryption protects personal data on the web.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "anfällig",
+    "en": "vulnerable / susceptible",
+    "example": "Veraltete Systeme sind besonders anfällig für Cyberangriffe.",
+    "example_en": "Outdated systems are particularly vulnerable to cyber attacks.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
    }
   ]
  }
