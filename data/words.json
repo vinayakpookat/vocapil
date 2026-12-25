@@ -3915,6 +3915,116 @@
     "slot": "night",
     "topic": "health and body"
    }
+  ],
+  "2026-12-25": [
+   {
+    "de": "der Stein",
+    "en": "stone",
+    "example": "Das ist ein grauer Stein.",
+    "example_en": "That is a grey stone.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Erde",
+    "en": "earth / soil",
+    "example": "Die Erde ist nass.",
+    "example_en": "The earth is wet.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "baden",
+    "en": "to bathe / to swim",
+    "example": "Wir baden im See.",
+    "example_en": "We are bathing in the lake.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Sturm",
+    "en": "storm",
+    "example": "Der Sturm bringt viel Wasser.",
+    "example_en": "The storm brings a lot of water.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Welle",
+    "en": "wave",
+    "example": "Die Welle im See ist klein.",
+    "example_en": "The wave in the lake is small.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "blühen",
+    "en": "to bloom",
+    "example": "Die gelben Blumen blühen im Garten.",
+    "example_en": "The yellow flowers are blooming in the garden.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Blitz",
+    "en": "lightning",
+    "example": "Nach dem lauten Donner sah man einen hellen Blitz.",
+    "example_en": "After the loud thunder, one saw a bright lightning bolt.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "der Donner",
+    "en": "thunder",
+    "example": "Der Donner hat die Kinder erschreckt.",
+    "example_en": "The thunder frightened the children.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Ernte",
+    "en": "harvest",
+    "example": "Die Bauern hoffen auf eine gute Ernte.",
+    "example_en": "The farmers hope for a good harvest.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Geologie",
+    "en": "geology",
+    "example": "Die Geologie dieses Gebirges ist komplex.",
+    "example_en": "The geology of this mountain range is complex.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Erosion",
+    "en": "erosion",
+    "example": "Starker Regen beschleunigt die Erosion der Klippen.",
+    "example_en": "Heavy rain accelerates the erosion of the cliffs.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   },
+   {
+    "de": "die Meteorologie",
+    "en": "meteorology",
+    "example": "Die Meteorologie analysiert globale Wetterphänomene.",
+    "example_en": "Meteorology analyzes global weather phenomena.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "weather and nature"
+   }
   ]
  }
 }
