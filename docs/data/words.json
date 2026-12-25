@@ -4024,6 +4024,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "weather and nature"
+   },
+   {
+    "de": "das Radio",
+    "en": "radio",
+    "example": "Ich höre morgens Radio.",
+    "example_en": "I listen to the radio in the morning.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "das Handy",
+    "en": "cell phone",
+    "example": "Wo ist mein Handy?",
+    "example_en": "Where is my cell phone?",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "zeigen",
+    "en": "to show",
+    "example": "Kannst du mir das Foto zeigen?",
+    "example_en": "Can you show me the photo?",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die SMS",
+    "en": "text message",
+    "example": "Ich habe dir eine SMS geschickt.",
+    "example_en": "I sent you a text message.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "surfen",
+    "en": "to surf (the internet)",
+    "example": "Er surft gerne im Internet.",
+    "example_en": "He likes to surf the internet.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "telefonieren",
+    "en": "to talk on the phone",
+    "example": "Sie telefoniert mit ihrer Freundin.",
+    "example_en": "She is talking on the phone with her friend.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Aufnahme",
+    "en": "recording",
+    "example": "Die Aufnahme von der Sendung ist gut.",
+    "example_en": "The recording of the broadcast is good.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "hochladen",
+    "en": "to upload",
+    "example": "Kannst du das Video heute hochladen?",
+    "example_en": "Can you upload the video today?",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "abonnieren",
+    "en": "to subscribe",
+    "example": "Ich möchte diesen YouTube-Kanal abonnieren.",
+    "example_en": "I would like to subscribe to this YouTube channel.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Berichterstattung",
+    "en": "reporting, coverage",
+    "example": "Die mediale Berichterstattung war sehr kritisch.",
+    "example_en": "The media coverage was very critical.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Zensur",
+    "en": "censorship",
+    "example": "In manchen Ländern gibt es strenge Zensur im Netz.",
+    "example_en": "In some countries, there is strict online censorship.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "veröffentlichen",
+    "en": "to publish",
+    "example": "Der Artikel wird morgen online veröffentlicht.",
+    "example_en": "The article will be published online tomorrow.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
    }
   ]
  }
