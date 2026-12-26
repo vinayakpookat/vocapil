@@ -4241,6 +4241,116 @@
     "slot": "night",
     "topic": "technology and media"
    }
+  ],
+  "2026-12-26": [
+   {
+    "de": "die Ampel",
+    "en": "traffic light",
+    "example": "Die Ampel ist rot.",
+    "example_en": "The traffic light is red.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Kreuzung",
+    "en": "intersection",
+    "example": "An der Kreuzung links gehen.",
+    "example_en": "Go left at the intersection.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "das Schild",
+    "en": "sign",
+    "example": "Das Schild zeigt den Weg.",
+    "example_en": "The sign shows the way.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "der Stadtplan",
+    "en": "city map",
+    "example": "Ich suche den Weg auf dem Stadtplan.",
+    "example_en": "I am looking for the way on the city map.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Haltestelle",
+    "en": "stop (bus/tram)",
+    "example": "Die nächste Haltestelle ist am Bahnhof.",
+    "example_en": "The next stop is at the train station.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Fußgängerzone",
+    "en": "pedestrian zone",
+    "example": "In der Fußgängerzone fahren keine Autos.",
+    "example_en": "No cars drive in the pedestrian zone.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Orientierung",
+    "en": "orientation",
+    "example": "Ohne Stadtplan verliere ich schnell die Orientierung.",
+    "example_en": "Without a city map I quickly lose my orientation.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Sackgasse",
+    "en": "dead end",
+    "example": "Diese Straße ist leider eine Sackgasse.",
+    "example_en": "Unfortunately, this street is a dead end.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "verbinden",
+    "en": "to connect",
+    "example": "Die neue Brücke verbindet die beiden Stadtteile.",
+    "example_en": "The new bridge connects the two districts.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Verkehrsführung",
+    "en": "traffic routing / management",
+    "example": "Die neue Verkehrsführung sorgt für weniger Staus.",
+    "example_en": "The new traffic routing ensures fewer traffic jams.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Barrierefreiheit",
+    "en": "accessibility",
+    "example": "Die Barrierefreiheit an Bahnhöfen muss verbessert werden.",
+    "example_en": "Accessibility at train stations must be improved.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Gentrifizierung",
+    "en": "gentrification",
+    "example": "Die Gentrifizierung verändert das Gesicht vieler Stadtteile.",
+    "example_en": "Gentrification is changing the face of many neighborhoods.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   }
   ]
  }
 }
