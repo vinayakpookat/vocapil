@@ -4350,6 +4350,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "city and directions"
+   },
+   {
+    "de": "gehen",
+    "en": "to walk / to go",
+    "example": "Wir gehen in den Park.",
+    "example_en": "We are going to the park.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "das Auto",
+    "en": "car",
+    "example": "Das Auto ist rot.",
+    "example_en": "The car is red.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Brücke",
+    "en": "bridge",
+    "example": "Die Brücke ist alt.",
+    "example_en": "The bridge is old.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Fahrkarte",
+    "en": "ticket",
+    "example": "Ich muss eine Fahrkarte kaufen.",
+    "example_en": "I need to buy a ticket.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "verlieren",
+    "en": "to lose",
+    "example": "Ich habe meinen Schlüssel verloren.",
+    "example_en": "I lost my key.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "gemütlich",
+    "en": "cozy / comfortable",
+    "example": "Das Café ist sehr gemütlich.",
+    "example_en": "The café is very cozy.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Richtung",
+    "en": "direction",
+    "example": "In welche Richtung müssen wir gehen?",
+    "example_en": "In which direction do we need to go?",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Baustelle",
+    "en": "construction site",
+    "example": "Wegen einer Baustelle gibt es hier viel Lärm.",
+    "example_en": "Because of a construction site there is a lot of noise here.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "zufrieden",
+    "en": "satisfied / content",
+    "example": "Ich bin mit dem Ergebnis sehr zufrieden.",
+    "example_en": "I am very satisfied with the result.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Verkehrsader",
+    "en": "arterial road / traffic artery",
+    "example": "Diese Straße ist eine wichtige Verkehrsader der Stadt.",
+    "example_en": "This street is an important traffic artery of the city.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "flankieren",
+    "en": "to flank / to accompany",
+    "example": "Neue Bäume flankieren die renovierte Straße.",
+    "example_en": "New trees flank the renovated street.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Stoßzeit",
+    "en": "rush hour",
+    "example": "Während der Stoßzeit sollte man das Zentrum meiden.",
+    "example_en": "During rush hour one should avoid the center.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "city and directions"
    }
   ]
  }
