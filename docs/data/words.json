@@ -4458,6 +4458,114 @@
     "level": "B2",
     "slot": "afternoon",
     "topic": "city and directions"
+   },
+   {
+    "de": "schön",
+    "en": "beautiful / nice",
+    "example": "Das Wetter heute ist sehr schön.",
+    "example_en": "The weather today is very nice.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "elf",
+    "en": "eleven",
+    "example": "Es ist jetzt elf Uhr.",
+    "example_en": "It is eleven o'clock now.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Anruf",
+    "en": "phone call",
+    "example": "Danke für den Anruf.",
+    "example_en": "Thanks for the call.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "vergessen",
+    "en": "to forget",
+    "example": "Du hast deinen Regenschirm vergessen.",
+    "example_en": "You forgot your umbrella.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "pünktlich",
+    "en": "punctual",
+    "example": "Der Zug war heute sehr pünktlich.",
+    "example_en": "The train was very punctual today.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "online",
+    "en": "online",
+    "example": "Ich buche meine Tickets immer online.",
+    "example_en": "I always book my tickets online.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "vermuten",
+    "en": "to suspect / to assume",
+    "example": "Ich vermute, dass es morgen regnen wird.",
+    "example_en": "I suspect that it will rain tomorrow.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "zentral",
+    "en": "central",
+    "example": "Die Wohnung liegt sehr zentral in der Stadt.",
+    "example_en": "The apartment is located very centrally in the city.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "aktualisieren",
+    "en": "to update",
+    "example": "Du musst die App auf deinem Gerät aktualisieren.",
+    "example_en": "You need to update the app on your device.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die künstliche Intelligenz",
+    "en": "artificial intelligence",
+    "example": "Künstliche Intelligenz verändert die moderne Arbeitswelt rasant.",
+    "example_en": "Artificial intelligence is rapidly changing the modern working world.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "bezüglich",
+    "en": "regarding / with respect to",
+    "example": "Ich habe eine Frage bezüglich Ihres Angebots.",
+    "example_en": "I have a question regarding your offer.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "voraussichtlich",
+    "en": "anticipated / expected",
+    "example": "Das Update wird voraussichtlich nächste Woche veröffentlicht.",
+    "example_en": "The update is expected to be released next week.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
    }
   ]
  }
