@@ -411,6 +411,212 @@
      "die Benutzeroberfläche"
     ]
    }
+  },
+  "2026-12-27": {
+   "A1": {
+    "level": "A1",
+    "story": "Es ist ein hell und guter Tag. Anna macht das Fenster auf und kann elf Vögel hören. Sie singen ein schönes Lied. Ein Vogel sitzt auf einem Ast. Anna will die Erde und die Blumen malen. Sie kauft Farbe für die Wand. Sie atmet tief und zeigt ihrer Mutter das Bild. Beide hören zu.",
+    "english": "It is a bright and good day. Anna opens the window and can hear eleven birds. They sing a nice song. A bird sits on a branch. Anna wants to paint the earth and the flowers. She buys paint for the wall. She breathes deeply and shows her mother the picture. Both listen.",
+    "quiz": [
+     {
+      "q": "What does 'der Ast' mean?",
+      "options": [
+       "branch",
+       "earth",
+       "wall"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'hell' mean?",
+      "options": [
+       "short",
+       "bright / light",
+       "good"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'die Wand' mean?",
+      "options": [
+       "window",
+       "song",
+       "wall"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "der Ast",
+     "die Erde",
+     "elf",
+     "das Lied",
+     "malen",
+     "die Wand",
+     "kurz",
+     "das Fenster",
+     "zuhören",
+     "gut",
+     "hören",
+     "kaufen",
+     "atmen",
+     "hell",
+     "zeigen"
+    ]
+   },
+   "A2": {
+    "level": "A2",
+    "story": "Gestern gab es einen großen Sturm. Der Wind war sehr laut. Draußen tanzte jede Welle im Meer. In meinem Zimmer war es kalt, weil die Heizung kaputt war. Ich nahm schnell eine warme Mütze. Ich brauchte einen Stadtplan, aber mein Handy hatte keine Batterie mehr. Ich konnte nicht im Internet surfen. Also musste ich das Passwort nicht eingeben. Ich stellte ein Buch zurück in das Regal. Dann sah ich auf dem Tisch meine Hausaufgabe. Ich rief eine Freundin an, um die Nachricht zu lesen und die Hausaufgabe abzuschreiben. Auf dem Weg goss ich noch die Blumen und ging dann schlafen.",
+    "english": "Yesterday there was a big storm. The wind was very loud. Outside every wave danced in the sea. In my room it was cold because the heater was broken. I quickly took a warm beanie. I needed a city map, but my cell phone had no battery left. I couldn't surf the internet. So I didn't have to enter the password. I put a book back into the shelf. Then I saw my homework on the table. I called a friend to read the message and copy the homework. On the way I also watered the flowers and then went to sleep.",
+    "quiz": [
+     {
+      "q": "What does 'der Sturm' mean?",
+      "options": [
+       "storm",
+       "star",
+       "story"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'das Regal' mean?",
+      "options": [
+       "carpet",
+       "shelf / bookcase",
+       "clock"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'die Mütze' mean?",
+      "options": [
+       "gloves",
+       "scarf",
+       "beanie / cap"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "der Stadtplan",
+     "das Regal",
+     "surfen",
+     "die Nachricht",
+     "die Batterie",
+     "fotografieren",
+     "abschreiben",
+     "der Sturm",
+     "die Heizung",
+     "laut",
+     "passwort",
+     "die Hausaufgabe",
+     "die Mütze",
+     "die Blumen",
+     "die Welle"
+    ]
+   },
+   "B1": {
+    "level": "B1",
+    "story": "Im gewöhnlichen Alltag einer Schule läuft nicht immer alles nach Plan. Heute gab es eine wichtige Klassenkonferenz für unsere Klassenstufe. Wir vermuten, dass ein starker Blitz die Festplatte beschädigt hat, sodass wir alle Daten schnell aktualisieren mussten. Zum Glück war die Schulleitung sehr fortschrittlich und hatte gute Vorsorge getroffen. Trotzdem fühlte sich die Situation wie eine Sackgasse an. Nach der Schule brauchte ich dringend Nachhilfe, aber davor musste ich noch eine kurze Aufnahme im Garten machen. Dort sah ich, wie die Bauern die Ernte einfuhren, während die Kühe frisches Gras konsumierten.",
+    "english": "In the usual everyday school routine, not everything always goes according to plan. Today there was an important teachers' meeting for our grade level. We suspect that a strong lightning strike damaged the hard drive, so we had to update all data quickly. Fortunately, the school management was very progressive and had taken good precautionary measures. Nevertheless, the situation felt like a dead end. After school I urgently needed tutoring, but before that I still had to make a short recording in the garden. There I saw how the farmers were bringing in the harvest while the cows were consuming fresh grass.",
+    "quiz": [
+     {
+      "q": "What does 'die Klassenkonferenz' mean?",
+      "options": [
+       "teachers' meeting / class council",
+       "classroom decoration",
+       "school sports festival"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'der Blitz' mean?",
+      "options": [
+       "lightning",
+       "umbrella",
+       "wind"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'die Vorsorge' mean?",
+      "options": [
+       "prevention / precautionary care",
+       "forecast",
+       "punishment"
+      ],
+      "answer": 0
+     }
+    ],
+    "used_words": [
+     "die Klassenkonferenz",
+     "gewöhnlich",
+     "aktualisieren",
+     "der Alltag",
+     "die Nachhilfe",
+     "der Blitz",
+     "vermuten",
+     "die Vorsorge",
+     "die Klassenstufe",
+     "die Ernte",
+     "konsumieren",
+     "die Sackgasse",
+     "fortschrittlich",
+     "die Aufnahme",
+     "die Festplatte"
+    ]
+   },
+   "B2": {
+    "level": "B2",
+    "story": "Um den Herausforderungen durch den Klimawandel zu begegnen, plant die Stadt eine neue Verkehrsführung, die den Radverkehr fördern soll. Diese Maßnahme ist nicht nur zeitsparend und effizient, sondern zeigt auch, wie wichtig nachhaltige Konzepte sind. Parallel dazu integriert die Universität künstliche Intelligenz in den Lehrplan, um die Wissensvermittlung zu verbessern. Bildung und technologische Innovation gehen Hand in Hand. Doch während Experten die sozialen Folgen wie die Gentrifizierung evaluieren, widme ich mich in meiner Freizeit ganz meiner großen Leidenschaft: dem Segeln im Rhythmus der Gezeiten. Nach einem anstrengenden Arbeitstag brauche ich diese Regeneration, um meine geistige Immunität und körperliche Gesundheit zu bewahren – fast so, als würde die Natur meine Energien therapieren.",
+    "english": "To meet the challenges of climate change, the city is planning a new traffic routing system designed to promote cycling. This measure is not only time-saving and efficient, but also shows how important sustainable concepts are. At the same time, the university is integrating artificial intelligence into the curriculum to improve the transmission of knowledge. Education and technological innovation go hand in hand. However, while experts evaluate social consequences such as gentrification, I dedicate my free time entirely to my great passion: sailing to the rhythm of the tides. After a exhausting workday, I need this recovery to preserve my mental immunity and physical health—almost as if nature were treating my energies.",
+    "quiz": [
+     {
+      "q": "What does 'die Verkehrsführung' mean?",
+      "options": [
+       "traffic routing / management",
+       "public transport schedule",
+       "driving license test"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does 'zeitsparend' mean?",
+      "options": [
+       "time-consuming",
+       "time-saving",
+       "timeless"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does 'die Gezeiten' mean?",
+      "options": [
+       "the seasons",
+       "the time zones",
+       "the tides"
+      ],
+      "answer": 2
+     }
+    ],
+    "used_words": [
+     "die Verkehrsführung",
+     "fördern",
+     "der Klimawandel",
+     "die Gezeiten",
+     "zeitsparend",
+     "effizient",
+     "therapieren",
+     "die Leidenschaft",
+     "der Lehrplan",
+     "die künstliche Intelligenz",
+     "die Regeneration",
+     "evaluieren",
+     "die Wissensvermittlung",
+     "die Immunität",
+     "die Gentrifizierung"
+    ]
+   }
   }
  },
  "revisions": {
