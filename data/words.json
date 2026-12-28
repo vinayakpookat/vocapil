@@ -4567,6 +4567,116 @@
     "slot": "night",
     "topic": "technology and media"
    }
+  ],
+  "2026-12-28": [
+   {
+    "de": "zwanzig",
+    "en": "twenty",
+    "example": "Das Buch kostet zwanzig Euro.",
+    "example_en": "The book costs twenty euros.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "haben",
+    "en": "to have",
+    "example": "Wir haben einen großen Hund.",
+    "example_en": "We have a big dog.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "hungrig",
+    "en": "hungry",
+    "example": "Bist du hungrig?",
+    "example_en": "Are you hungry?",
+    "level": "A1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Geldbörse",
+    "en": "wallet / purse",
+    "example": "Meine Geldbörse liegt auf dem Tisch.",
+    "example_en": "My wallet is on the table.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "sparen",
+    "en": "to save (money)",
+    "example": "Ich möchte für den Urlaub sparen.",
+    "example_en": "I would like to save money for the vacation.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "ausgeben",
+    "en": "to spend (money)",
+    "example": "Er will nicht viel Geld für Kleidung ausgeben.",
+    "example_en": "He doesn't want to spend a lot of money on clothes.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Ersparnis",
+    "en": "savings",
+    "example": "Mit dieser Karte haben wir eine tolle Ersparnis beim Einkaufen.",
+    "example_en": "With this card we have great savings while shopping.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "der Betrag",
+    "en": "amount (of money)",
+    "example": "Bitte überweisen Sie den Betrag bis Freitag.",
+    "example_en": "Please transfer the amount by Friday.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "ausgleichen",
+    "en": "to balance / to settle",
+    "example": "Ich muss mein Konto diesen Monat ausgleichen.",
+    "example_en": "I need to balance my account this month.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Liquidität",
+    "en": "liquidity",
+    "example": "Das Unternehmen muss seine Liquidität sichern.",
+    "example_en": "The company must secure its liquidity.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Wohlstandsgesellschaft",
+    "en": "affluent society",
+    "example": "Wir leben in einer Wohlstandsgesellschaft mit hohem Konsum.",
+    "example_en": "We live in an affluent society with high consumption.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "bilanzieren",
+    "en": "to take stock / to balance the books",
+    "example": "Am Jahresende muss der Betrieb alle Einnahmen bilanzieren.",
+    "example_en": "At the end of the year, the business must balance all revenues.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "shopping and money"
+   }
   ]
  }
 }
