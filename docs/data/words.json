@@ -4677,6 +4677,116 @@
     "slot": "night",
     "topic": "shopping and money"
    }
+  ],
+  "2026-12-29": [
+   {
+    "de": "wohnen",
+    "en": "to live / to reside",
+    "example": "Wir wohnen in einem kleinen Haus.",
+    "example_en": "We live in a small house.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "sieben",
+    "en": "seven",
+    "example": "Die Katze hat sieben Leben.",
+    "example_en": "The cat has seven lives.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Straße",
+    "en": "street",
+    "example": "Diese Straße ist sehr lang.",
+    "example_en": "This street is very long.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "abholen",
+    "en": "to pick up",
+    "example": "Kannst du mich vom Flughafen abholen?",
+    "example_en": "Can you pick me up from the airport?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "geradeaus",
+    "en": "straight ahead",
+    "example": "Gehen Sie hier einfach geradeaus.",
+    "example_en": "Just go straight ahead from here.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "abbiegen",
+    "en": "to turn",
+    "example": "An der nächsten Ampel müssen Sie links abbiegen.",
+    "example_en": "You have to turn left at the next traffic light.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Stadtverwaltung",
+    "en": "city administration / municipal government",
+    "example": "Die Stadtverwaltung plant neue Radwege.",
+    "example_en": "The city administration is planning new bike lanes.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "allerdings",
+    "en": "however / though",
+    "example": "Das Ticket ist günstig, allerdings sehr langsam.",
+    "example_en": "The ticket is cheap, however very slow.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "der Stadtteil",
+    "en": "district / neighborhood",
+    "example": "Unser Stadtteil hat viele Parks.",
+    "example_en": "Our neighborhood has many parks.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Verkehrsplanung",
+    "en": "traffic planning",
+    "example": "Moderne Verkehrsplanung priorisiert den öffentlichen Nahverkehr.",
+    "example_en": "Modern traffic planning prioritizes public transport.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "flanieren",
+    "en": "to stroll leisurely",
+    "example": "Am Wochenende flanieren viele Menschen durch die Fußgängerzone.",
+    "example_en": "On the weekend, many people stroll through the pedestrian zone.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   },
+   {
+    "de": "die Anbindung",
+    "en": "connection / accessibility",
+    "example": "Die gute verkehrstechnische Anbindung ist ein großer Vorteil.",
+    "example_en": "The good transport connection is a major advantage.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "city and directions"
+   }
   ]
  }
 }
