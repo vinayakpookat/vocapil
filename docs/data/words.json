@@ -4786,6 +4786,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "city and directions"
+   },
+   {
+    "de": "fünfzig",
+    "en": "fifty",
+    "example": "Das Buch kostet fünfzig Euro.",
+    "example_en": "The book costs fifty euros.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "guten Morgen",
+    "en": "good morning",
+    "example": "Guten Morgen, wie geht es dir?",
+    "example_en": "Good morning, how are you?",
+    "level": "A1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "fleißig",
+    "en": "hardworking",
+    "example": "Der neue Kollege ist sehr fleißig.",
+    "example_en": "The new colleague is very hardworking.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "der Feierabend",
+    "en": "end of the workday",
+    "example": "Um 17 Uhr beginnt mein Feierabend.",
+    "example_en": "At 5 PM my workday ends.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Gehaltsabrechnung",
+    "en": "payslip",
+    "example": "Ich habe heute meine Gehaltsabrechnung bekommen.",
+    "example_en": "I received my payslip today.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "kollegial",
+    "en": "collegial / supportive",
+    "example": "Mein neues Team ist sehr kollegial.",
+    "example_en": "My new team is very supportive.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Arbeitsbedingung",
+    "en": "working condition",
+    "example": "Die Arbeitsbedingungen in diesem Betrieb sind fair.",
+    "example_en": "The working conditions in this company are fair.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "folglich",
+    "en": "consequently",
+    "example": "Er hat viel gearbeitet, folglich ist er müde.",
+    "example_en": "He worked a lot, consequently he is tired.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Weiterbildung",
+    "en": "further education / training",
+    "example": "Die Firma bezahlt eine berufliche Weiterbildung.",
+    "example_en": "The company pays for professional training.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Eigenverantwortung",
+    "en": "personal responsibility",
+    "example": "In dieser Position ist große Eigenverantwortung gefragt.",
+    "example_en": "This position requires a high degree of personal responsibility.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "die Diversität",
+    "en": "diversity",
+    "example": "Diversität am Arbeitsplatz fördert die Kreativität.",
+    "example_en": "Diversity in the workplace fosters creativity.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "work and jobs"
+   },
+   {
+    "de": "partizipieren",
+    "en": "to participate",
+    "example": "Alle Mitarbeiter sollen am Projekt partizipieren.",
+    "example_en": "All employees should participate in the project.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "work and jobs"
    }
   ]
  }
