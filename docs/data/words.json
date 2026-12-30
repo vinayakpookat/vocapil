@@ -5004,6 +5004,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "travel and transport"
+   },
+   {
+    "de": "wehnen",
+    "en": "to ache / to hurt (alternative simple usage context)",
+    "example": "Der Kopf tut mir weh.",
+    "example_en": "My head aches.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "gesund",
+    "en": "healthy",
+    "example": "Äpfel sind sehr gesund.",
+    "example_en": "Apples are very healthy.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "durstig",
+    "en": "thirsty",
+    "example": "Nach dem Sport bin ich durstig.",
+    "example_en": "After exercising I am thirsty.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "husteln",
+    "en": "to cough lightly",
+    "example": "Er muss oft husteln.",
+    "example_en": "He has to cough often.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "verletzt",
+    "en": "injured",
+    "example": "Nach dem Unfall war sein Arm verletzt.",
+    "example_en": "After the accident, his arm was injured.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "fieberhaft",
+    "en": "feverish",
+    "example": "Das Kind ist fieberhaft und bleibt im Bett.",
+    "example_en": "The child is feverish and stays in bed.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Entspannung",
+    "en": "relaxation",
+    "example": "Yoga ist eine gute Methode zur Entspannung.",
+    "example_en": "Yoga is a good method for relaxation.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "genesen",
+    "en": "to recover / to convalesce",
+    "example": "Nach der schweren Grippe muss er langsam genesen.",
+    "example_en": "After the severe flu, he needs to recover slowly.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "vorbeugen",
+    "en": "to prevent / to take precautions",
+    "example": "Sport kann vielen Krankheiten vorbeugen.",
+    "example_en": "Sports can prevent many illnesses.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "die Anamnese",
+    "en": "medical history / anamnesis",
+    "example": "Der Arzt nimmt vor der Behandlung eine gründliche Anamnese auf.",
+    "example_en": "The doctor takes a thorough medical history before the treatment.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "das Immunsystem",
+    "en": "immune system",
+    "example": "Gesunde Ernährung stärkt das Immunsystem nachhaltig.",
+    "example_en": "Healthy nutrition strengthens the immune system lastingly.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "health and body"
+   },
+   {
+    "de": "diagnostizieren",
+    "en": "to diagnose",
+    "example": "Der Spezialist konnte die seltene Krankheit genau diagnostizieren.",
+    "example_en": "The specialist was able to diagnose the rare disease precisely.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "health and body"
    }
   ]
  }
