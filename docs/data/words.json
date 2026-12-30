@@ -4895,6 +4895,116 @@
     "slot": "night",
     "topic": "work and jobs"
    }
+  ],
+  "2026-12-30": [
+   {
+    "de": "das Flugzeug",
+    "en": "airplane",
+    "example": "Das Flugzeug fliegt nach Berlin.",
+    "example_en": "The airplane is flying to Berlin.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "langsam",
+    "en": "slow",
+    "example": "Das Auto fährt sehr langsam.",
+    "example_en": "The car is driving very slowly.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "weit",
+    "en": "far",
+    "example": "Ist der Bahnhof weit von hier?",
+    "example_en": "Is the station far from here?",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Koffer",
+    "en": "suitcases",
+    "example": "Packen wir die Koffer für den Urlaub.",
+    "example_en": "Let's pack the suitcases for the vacation.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "verreisen",
+    "en": "to go on a trip / travel",
+    "example": "Im Sommer möchte ich nach Italien verreisen.",
+    "example_en": "In summer I would like to travel to Italy.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "der Bahnsteig",
+    "en": "platform",
+    "example": "Unser Zug fährt von Gleis vier ab, nicht am Bahnsteig fünf.",
+    "example_en": "Our train departs from track four, not platform five.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Reservierung",
+    "en": "reservation",
+    "example": "Ohne eine Online-Reservierung bekommen wir keinen Sitzplatz im Abteil.",
+    "example_en": "Without an online reservation, we won't get a seat in the compartment.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "beschleunigen",
+    "en": "to accelerate / speed up",
+    "example": "Der Lokführer musste den Zug vor der Kurve nicht beschleunigen.",
+    "example_en": "The driver did not have to accelerate the train before the curve.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Fernreise",
+    "en": "long-distance trip",
+    "example": "Eine Fernreise erfordert eine sorgfältige Planung im Voraus.",
+    "example_en": "A long-distance trip requires careful planning in advance.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "die Verkehrsregelung",
+    "en": "traffic regulation / traffic control",
+    "example": "Eine moderne Verkehrsregelung reduziert Staus in der Innenstadt erheblich.",
+    "example_en": "Modern traffic regulation significantly reduces traffic jams in the city center.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "kompensieren",
+    "en": "to compensate",
+    "example": "Man kann den CO2-Ausstoß von Flugreisen durch Spenden kompensieren.",
+    "example_en": "You can compensate for the carbon emissions of air travel through donations.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   },
+   {
+    "de": "der Pendlerverkehr",
+    "en": "commuter traffic",
+    "example": "Der Pendlerverkehr belastet die öffentlichen Verkehrsmittel morgens stark.",
+    "example_en": "Commuter traffic heavily burdens public transport in the morning.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "travel and transport"
+   }
   ]
  }
 }
