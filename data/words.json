@@ -5222,6 +5222,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "home and furniture"
+   },
+   {
+    "de": "zehn",
+    "en": "ten",
+    "example": "Die Katze hat zehn Mäuse gesehen.",
+    "example_en": "The cat saw ten mice.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "kennen",
+    "en": "to know (someone/something)",
+    "example": "Ich kenne diese Stadt sehr gut.",
+    "example_en": "I know this city very well.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Kamera",
+    "en": "camera",
+    "example": "Die Kamera macht gute Fotos.",
+    "example_en": "The camera takes good photos.",
+    "level": "A1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "krankenversichert",
+    "en": "health-insured",
+    "example": "In Deutschland ist jeder Bürger krankenversichert.",
+    "example_en": "In Germany, every citizen is health-insured.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "teilen",
+    "en": "to share",
+    "example": "Kannst du dieses Foto mit mir teilen?",
+    "example_en": "Can you share this photo with me?",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "kabellos",
+    "en": "wireless",
+    "example": "Ich benutze nur noch kabellose Kopfhörer.",
+    "example_en": "I only use wireless headphones anymore.",
+    "level": "A2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "berichten",
+    "en": "to report",
+    "example": "Die Medien berichten über die neuen technologischen Entwicklungen.",
+    "example_en": "The media report on the new technological developments.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Unterhaltung",
+    "en": "entertainment / conversation",
+    "example": "Streaming-Dienste bieten heutzutage viel digitale Unterhaltung.",
+    "example_en": "Streaming services offer a lot of digital entertainment nowadays.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "zufolge",
+    "en": "according to",
+    "example": "Einem aktuellen Bericht zufolge steigen die Nutzerzahlen.",
+    "example_en": "According to a recent report, user numbers are increasing.",
+    "level": "B1",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Manipulation",
+    "en": "manipulation",
+    "example": "Man diskutiert oft über die Manipulation von Daten im Internet.",
+    "example_en": "People often discuss the manipulation of data on the internet.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "kompromittieren",
+    "en": "to compromise",
+    "example": "Ein schwaches Passwort kann das gesamte System kompromittieren.",
+    "example_en": "A weak password can compromise the entire system.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
+   },
+   {
+    "de": "zeitgenössisch",
+    "en": "contemporary",
+    "example": "Zeitgenössische Medienkunst verbindet Technologie mit kreativem Ausdruck.",
+    "example_en": "Contemporary media art combines technology with creative expression.",
+    "level": "B2",
+    "slot": "night",
+    "topic": "technology and media"
    }
   ]
  }
