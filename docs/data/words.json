@@ -5113,6 +5113,116 @@
     "slot": "afternoon",
     "topic": "health and body"
    }
+  ],
+  "2026-12-31": [
+   {
+    "de": "stehen",
+    "en": "to stand",
+    "example": "Der Schrank steht im Zimmer.",
+    "example_en": "The wardrobe stands in the room.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "breit",
+    "en": "wide",
+    "example": "Das Sofa ist breit.",
+    "example_en": "The sofa is wide.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "der Sessel",
+    "en": "armchair",
+    "example": "Der Sessel ist bequem.",
+    "example_en": "The armchair is comfortable.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Kommode",
+    "en": "chest of drawers",
+    "example": "Die Schlüssel liegen auf der Kommode.",
+    "example_en": "The keys are on the chest of drawers.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "aufräumen",
+    "en": "to tidy up",
+    "example": "Ich muss heute mein Zimmer aufräumen.",
+    "example_en": "I have to tidy up my room today.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "bequem",
+    "en": "comfortable",
+    "example": "Dieses Sofa ist sehr bequem.",
+    "example_en": "This sofa is very comfortable.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "ausserdem",
+    "en": "furthermore / besides",
+    "example": "Der Tisch ist günstig, und außerdem sieht er gut aus.",
+    "example_en": "The table is cheap, and besides, it looks good.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "anscheinend",
+    "en": "apparently",
+    "example": "Anscheinend bleibt er heute zu Hause.",
+    "example_en": "Apparently he is staying home today.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "gelingen",
+    "en": "to succeed / to turn out well",
+    "example": "Der Kuchen ist mir gut gelungen.",
+    "example_en": "The cake turned out really well for me.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Gemütlichkeit",
+    "en": "cosiness / comfort",
+    "example": "Das warme Licht im Wohnzimmer schafft eine tolle Gemütlichkeit.",
+    "example_en": "The warm light in the living room creates a great sense of cosiness.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "die Verarbeitung",
+    "en": "workmanship / processing",
+    "example": "Die hochwertige Verarbeitung der Möbel rechtfertigt den Preis.",
+    "example_en": "The high-quality workmanship of the furniture justifies the price.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   },
+   {
+    "de": "beibehalten",
+    "en": "to maintain / to keep",
+    "example": "Wir möchten unseren minimalistischen Wohnstil beibehalten.",
+    "example_en": "We would like to maintain our minimalist living style.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "home and furniture"
+   }
   ]
  }
 }
