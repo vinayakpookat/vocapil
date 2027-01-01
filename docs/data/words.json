@@ -5331,6 +5331,116 @@
     "slot": "night",
     "topic": "technology and media"
    }
+  ],
+  "2027-01-01": [
+   {
+    "de": "verkaufen",
+    "en": "to sell",
+    "example": "Der Laden verkauft frisches Obst.",
+    "example_en": "The shop sells fresh fruit.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "achtzig",
+    "en": "eighty",
+    "example": "Die Hose kostet achtzig Euro.",
+    "example_en": "The trousers cost eighty euros.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "das Bargeld",
+    "en": "cash",
+    "example": "Ich habe kein Bargeld dabei.",
+    "example_en": "I do not have cash with me.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "zurückgeben",
+    "en": "to return (an item)",
+    "example": "Kann ich diesen Rock zurückgeben?",
+    "example_en": "Can I return this skirt?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "Geld abheben",
+    "en": "to withdraw money",
+    "example": "Ich muss zur Bank gehen und Geld abheben.",
+    "example_en": "I need to go to the bank and withdraw money.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "bar",
+    "en": "in cash",
+    "example": "Kann ich hier bar bezahlen?",
+    "example_en": "Can I pay in cash here?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "rabattiert",
+    "en": "discounted",
+    "example": "Im Sommerschlussverkauf sind viele Artikel rabattiert.",
+    "example_en": "Many items are discounted during the summer sale.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "hingegen",
+    "en": "on the other hand / whereas",
+    "example": "Online-Shopping ist bequem; die Beratung im Geschäft fehlt hingegen.",
+    "example_en": "Online shopping is convenient; on the other hand, in-store advice is lacking.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "das Budget",
+    "en": "budget",
+    "example": "Wir müssen unser Budget für den Monat planen.",
+    "example_en": "We must plan our budget for the month.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "die Preissteigerung",
+    "en": "price increase",
+    "example": "Die ständigen Preissteigerungen belasten das Budget.",
+    "example_en": "The constant price increases are straining the budget.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "schmälern",
+    "en": "to reduce / to diminish (e.g., profits, purchasing power)",
+    "example": "Die Inflation kann die Kaufkraft der Bürger schmälern.",
+    "example_en": "Inflation can diminish the purchasing power of citizens.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   },
+   {
+    "de": "solvibel",
+    "en": "solvent",
+    "example": "Das Unternehmen muss nachweisen, dass es langfristig solvibel bleibt.",
+    "example_en": "The company must prove that it remains solvent in the long term.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "shopping and money"
+   }
   ]
  }
 }
