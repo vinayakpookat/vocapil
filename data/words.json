@@ -5440,6 +5440,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "shopping and money"
+   },
+   {
+    "de": "zahlen",
+    "en": "to pay",
+    "example": "Ich möchte bitte zahlen.",
+    "example_en": "I would like to pay, please.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "der Computer",
+    "en": "computer",
+    "example": "Der Computer ist neu.",
+    "example_en": "The computer is new.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "digital",
+    "en": "digital",
+    "example": "Das Buch ist digital.",
+    "example_en": "The book is digital.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Postkarte",
+    "en": "postcard",
+    "example": "Ich schreibe dir aus dem Urlaub eine Postkarte.",
+    "example_en": "I am writing you a postcard from my vacation.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "abschicken",
+    "en": "to send / to dispatch",
+    "example": "Kannst du diese E-Mail für mich abschicken?",
+    "example_en": "Can you send this email for me?",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Briefmarke",
+    "en": "stamp",
+    "example": "Du brauchst eine Briefmarke für den Brief.",
+    "example_en": "You need a stamp for the letter.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Medien",
+    "en": "media",
+    "example": "Soziale Medien spielen eine wichtige Rolle in unserem Leben.",
+    "example_en": "Social media plays an important role in our lives.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "beitragen",
+    "en": "to contribute",
+    "example": "Jeder kann zum Umweltschutz beitragen.",
+    "example_en": "Everyone can contribute to environmental protection.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "mittlerweile",
+    "en": "meanwhile / by now",
+    "example": "Mittlerweile nutzen fast alle Menschen soziale Netzwerke.",
+    "example_en": "By now, almost everyone uses social networks.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Datensicherheit",
+    "en": "data security",
+    "example": "Datensicherheit hat bei diesem Cloud-Anbieter oberste Priorität.",
+    "example_en": "Data security is the top priority for this cloud provider.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "fortgeschritten",
+    "en": "advanced",
+    "example": "Für diesen Kurs sind fortgeschrittene Programmierkenntnisse erforderlich.",
+    "example_en": "Advanced programming skills are required for this course.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Desinformation",
+    "en": "disinformation",
+    "example": "Soziale Netzwerke müssen stärker gegen Desinformation vorgehen.",
+    "example_en": "Social networks must take stronger action against disinformation.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "technology and media"
    }
   ]
  }
