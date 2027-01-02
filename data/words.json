@@ -5549,6 +5549,116 @@
     "slot": "afternoon",
     "topic": "technology and media"
    }
+  ],
+  "2027-01-02": [
+   {
+    "de": "zwölf",
+    "en": "twelve",
+    "example": "Die Uhr zeigt zwölf.",
+    "example_en": "The clock shows twelve.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "tragen",
+    "en": "to wear / to carry",
+    "example": "Er trägt heute eine blaue Jacke.",
+    "example_en": "He is wearing a blue jacket today.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "acht",
+    "en": "eight",
+    "example": "Der Kurs beginnt um acht Uhr.",
+    "example_en": "The course starts at eight o'clock.",
+    "level": "A1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "sonnig",
+    "en": "sunny",
+    "example": "Morgen wird das Wetter sonnig und warm.",
+    "example_en": "Tomorrow the weather will be sunny and warm.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Steckdose",
+    "en": "electrical socket / plug point",
+    "example": "Wo ist hier eine Steckdose für mein Handy?",
+    "example_en": "Where is a socket here for my cell phone?",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "abspeichern",
+    "en": "to save (files/data)",
+    "example": "Vergiss nicht, das Dokument auf dem PC abzuspeichern.",
+    "example_en": "Don't forget to save the document on the PC.",
+    "level": "A2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "geizig",
+    "en": "stingy",
+    "example": "Er möchte kein Geld ausgeben, er ist sehr geizig.",
+    "example_en": "He doesn't want to spend money, he is very stingy.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "reaktivieren",
+    "en": "to reactivate",
+    "example": "Ich muss mein Social-Media-Konto reaktivieren.",
+    "example_en": "I need to reactivate my social media account.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "multimedial",
+    "en": "multimedia",
+    "example": "Der Vortrag wurde sehr anschaulich und multimedial gestaltet.",
+    "example_en": "The presentation was designed to be very clear and multimedia-based.",
+    "level": "B1",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Datenmenge",
+    "en": "amount of data",
+    "example": "Das System verarbeitet eine riesige Datenmenge.",
+    "example_en": "The system processes a huge amount of data.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "implementieren",
+    "en": "to implement",
+    "example": "Wir müssen die neue Software nächste Woche implementieren.",
+    "example_en": "We need to implement the new software next week.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   },
+   {
+    "de": "die Medienkompetenz",
+    "en": "media literacy",
+    "example": "Medienkompetenz ist in der heutigen digitalisierten Welt unerlässlich.",
+    "example_en": "Media literacy is essential in today's digitized world.",
+    "level": "B2",
+    "slot": "morning",
+    "topic": "technology and media"
+   }
   ]
  }
 }
