@@ -5658,6 +5658,114 @@
     "level": "B2",
     "slot": "morning",
     "topic": "technology and media"
+   },
+   {
+    "de": "der Hut",
+    "en": "hat",
+    "example": "Der Hut ist blau.",
+    "example_en": "The hat is blue.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "eng",
+    "en": "tight",
+    "example": "Die Hose ist zu eng.",
+    "example_en": "The trousers are too tight.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "der Mantel",
+    "en": "coat",
+    "example": "Der Mantel ist schwarz.",
+    "example_en": "The coat is black.",
+    "level": "A1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Unterwäsche",
+    "en": "underwear",
+    "example": "Ich muss frische Unterwäsche kaufen.",
+    "example_en": "I need to buy fresh underwear.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "passen",
+    "en": "to fit (size)",
+    "example": "Der Pullover passt mir gut.",
+    "example_en": "The sweater fits me well.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "bunt",
+    "en": "colorful",
+    "example": "Ich mag bunte Kleidung im Sommer.",
+    "example_en": "I like colorful clothing in summer.",
+    "level": "A2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Garderobe",
+    "en": "wardrobe / coat rack",
+    "example": "Häng bitte deine Jacke an die Garderobe.",
+    "example_en": "Please hang your jacket on the coat rack.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "aussehen",
+    "en": "to look (appearance)",
+    "example": "In diesem Anzug siehst du sehr elegant aus.",
+    "example_en": "You look very elegant in this suit.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "gefällt",
+    "en": "appeals to / pleases",
+    "example": "Dieser modische Stil gefällt mir wirklich.",
+    "example_en": "I really like this fashion style.",
+    "level": "B1",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Konfektionsgröße",
+    "en": "clothing size",
+    "example": "Wissen Sie zufällig Ihre genaue Konfektionsgröße?",
+    "example_en": "Do you happen to know your exact clothing size?",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "die Masche",
+    "en": "stitch / mesh",
+    "example": "Bei diesem Wollpulli hat sich eine Masche gelöst.",
+    "example_en": "A stitch has come undone in this woolen sweater.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
+   },
+   {
+    "de": "sich kleiden",
+    "en": "to dress oneself",
+    "example": "Sie pflegt sich stets sehr stilsicher zu kleiden.",
+    "example_en": "She always maintains a very stylish way of dressing.",
+    "level": "B2",
+    "slot": "afternoon",
+    "topic": "clothes"
    }
   ]
  }
